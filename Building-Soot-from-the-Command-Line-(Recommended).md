@@ -23,22 +23,7 @@ git clone https://github.com/Sable/soot.git
 git checkout develop
 ```
 
-
-
-## Step 2: Rename Settings file
-
-Rename the file `ant.settings.jenkins` to `ant.settings`.
-
-## Step 3: Build Soot's Options
-
-In order to (re-)build Soot's options run `ant options`.
-
-## Step 4: Build Singletons
-
-In order to (re-)build Soot's singletons run `ant singletons`.
-
-
-## Step 3: Build Soot Jar (Excluding Dependencies)
+## Step 2: Build Soot Jar (Excluding Dependencies)
 
 In order to build a Soot jar containing Soot's core classes run
 `mvn clean compile package`.
@@ -46,7 +31,7 @@ The resulting jar is saved as `target/sootclasses-trunk.jar`.
 
 
 
-## Alternative - Step 3: Build Soot Jar (Including Dependencies)
+## Alternative - Step 2: Build Soot Jar (Including Dependencies)
 
 By default, maven does not include any dependencies in the resulting jar file `target/sootclasses-trunk.jar` but defines them in the file `sootclasses-trunk.jar:META-INF/maven/pom.xml.`
 
