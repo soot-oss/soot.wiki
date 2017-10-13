@@ -35,5 +35,5 @@ The resulting jar is saved as `target/sootclasses-trunk.jar`.
 
 By default, maven does not include any dependencies in the resulting jar file `target/sootclasses-trunk.jar` but defines them in the file `sootclasses-trunk.jar:META-INF/maven/pom.xml.`
 
-If you need a full soot jar including all dependencies run `mvn assembly:single`.
+If you need a full soot jar including all dependencies run `mvn clean compile assembly:single`.
 The resulting jar file `target/sootclasses-trunk-jar-with-dependencies.jar` includes all dependencies.
