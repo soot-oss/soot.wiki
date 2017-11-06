@@ -8,5 +8,5 @@ Note: When integrating Soot with Maven, Maven is also able to obtain the correct
 
 
 ## Development
-[Options](https://soot-build.cs.uni-paderborn.de/public/origin/develop/soot/soot-develop/options/soot_options.htm)
-[Java Doc](https://soot-build.cs.uni-paderborn.de/public/origin/develop/soot/soot-develop/jdoc/)
+- [Options](https://soot-build.cs.uni-paderborn.de/public/origin/develop/soot/soot-develop/options/soot_options.htm)
+- [Java Doc](https://soot-build.cs.uni-paderborn.de/public/origin/develop/soot/soot-develop/jdoc/)
