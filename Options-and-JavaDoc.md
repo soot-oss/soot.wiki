@@ -6,6 +6,7 @@ Note: When integrating Soot with Maven, Maven is also able to obtain the correct
 
 ## Release
 
+Options and Java Doc can be foud [here](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/) in the `options` and `jdoc` folders corresponding to the Soot release version.
 
 ## Development
 - [Options](https://soot-build.cs.uni-paderborn.de/public/origin/develop/soot/soot-develop/options/soot_options.htm)
