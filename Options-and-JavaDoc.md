@@ -1,8 +1,8 @@
-# Soot command-line options and Java Doc
+# Soot command-line options and JavaDoc
 
-You can obtain the Soot command-line options and Java Doc for either one of our managed releases or for the latest snapshot build of the `develop` branch.
+You can obtain the Soot command-line options and JavaDoc for either one of our managed releases or for the latest snapshot build of the `develop` branch.
 
-Note: When integrating Soot with Maven, Maven is also able to obtain the correct Java Doc for the used version.
+Note: When integrating Soot with Maven, Maven is also able to obtain the correct JavaDoc for the used version.
 
 ## Release
 
