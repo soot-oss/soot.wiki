@@ -1,5 +1,5 @@
 ****Note that unless you are directly working on the Soot source code (adding features, fixing bugs, etc.), you are recommended to use the nightly builds 
-https://soot-build.cs.upb.de/nightly/****
+https://soot-build.cs.uni-paderborn.de/nightly/ ****
 
 
 
