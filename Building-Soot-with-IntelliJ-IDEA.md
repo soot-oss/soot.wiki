@@ -38,7 +38,7 @@ Go to view and open module settings and Dependencies tab and select your Java ve
                      
 **Step 9**  
 Download the missing jars: 
-* heros.jar and jasminclasses.jar, available from https://soot-build.cs.uni-paderborn.de/nightly/soot [This location now contains `soot-trunk.jar` which needs to be downloaded instead of both `heros.jar` and `jasminclasses.jar`. The project will still compile and run in IntelliJ Idea]
+* heros.jar and jasminclasses.jar, available from https://soot-build.cs.uni-paderborn.de/public/origin/develop/soot/ [This location now contains `soot-trunk.jar` which needs to be downloaded instead of both `heros.jar` and `jasminclasses.jar`. The project will still compile and run in IntelliJ Idea]
 * ant.jar is available e.g. at http://mvnrepository.com/artifact/org.apache.ant/ant/1.9.2  
 * java_cup.jar available from Sable/jasmin repo at https://github.com/Sable/jasmin/tree/master/libs
 
