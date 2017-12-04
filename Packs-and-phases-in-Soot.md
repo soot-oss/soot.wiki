@@ -4,7 +4,7 @@ One frequent question that comes up on the Soot mailing list is when to run a pa
 
 Soot supports hundreds of very fine grained options that allow you to tune all the analyses and optimizations to your needs, directly from the command line.
 
-The general format of these command line options is `-p PHASE OPT:VAL`. A complete document of all phase options is available [here](https://soot-build.cs.uni-paderborn.de/doc/sootoptions/#phaseOptions). For instance, let’s say that we want to preserve the names of local variables (if possible) when performing an analysis within Soot. Then we can add the command line option `-p jb use-original-names:true`. A shortcut is `-p jb use-original-names`, where the true is implicitly assumed.
+The general format of these command line options is `-p PHASE OPT:VAL`. A complete document of all phase options is available [here](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/options/soot_options.htm#phaseOptions). For instance, let’s say that we want to preserve the names of local variables (if possible) when performing an analysis within Soot. Then we can add the command line option `-p jb use-original-names:true`. A shortcut is `-p jb use-original-names`, where the true is implicitly assumed.
 
 ## jb: Jimple Body Creation
 
@@ -16,12 +16,12 @@ The diagram above shows you the different packs that exist in Soot. First, Soot 
 
 Then Soot next applies four whole-program packs
 
-1. [`cg`](https://soot-build.cs.uni-paderborn.de/doc/sootoptions/#phase_5), the call graph pack,
-2. [`wjtp`](https://soot-build.cs.uni-paderborn.de/doc/sootoptions/#phase_8), the whole-jimple transformation pack,
-3. [`wjop`](https://soot-build.cs.uni-paderborn.de/doc/sootoptions/#phase_9), the whole-jimple optimization pack, and
-4. [`wjap`](https://soot-build.cs.uni-paderborn.de/doc/sootoptions/#phase_10), the whole-jimple annotation pack.
+1. [`cg`](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/options/soot_options.htm#phase_5), the call graph pack,
+2. [`wjtp`](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/options/soot_options.htm#phase_8), the whole-jimple transformation pack,
+3. [`wjop`](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/options/soot_options.htm#phase_9), the whole-jimple optimization pack, and
+4. [`wjap`](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/options/soot_options.htm#phase_10), the whole-jimple annotation pack.
 
-All of these packs can be changed, and in particular one can add [`SceneTransformer`](https://soot-build.cs.uni-paderborn.de/doc/soot/soot/SceneTransformer.html)s to these packs that conduct a whole-program analysis. A SceneTransformer accesses the program through the [`Scene`](https://soot-build.cs.uni-paderborn.de/doc/soot/soot/Scene.html) in order to analyze and transform the program. This code snippet here adds a dummy transformer to the `wjtp` pack:
+All of these packs can be changed, and in particular one can add [`SceneTransformer`](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/jdoc/soot/SceneTransformer.html)s to these packs that conduct a whole-program analysis. A SceneTransformer accesses the program through the [`Scene`](https://soot-build.cs.uni-paderborn.de/doc/soot/soot/Scene.html) in order to analyze and transform the program. This code snippet here adds a dummy transformer to the `wjtp` pack:
 
     public static void main(String[] args) {
       PackManager.v().getPack("wjtp").add(
@@ -40,9 +40,9 @@ All of these packs can be changed, and in particular one can add [`SceneTransfor
 
 Similar to Soot’s whole-program packs, Soot then applies –again to each body– a sequence of three packs:
 
-1. [`jtp`](https://soot-build.cs.uni-paderborn.de/doc/sootoptions/#phase_14), the jimple transformation pack,
-2. [`jop`](https://soot-build.cs.uni-paderborn.de/doc/sootoptions/#phase_15), the jimple optimization pack, and
-3. [`jap`](https://soot-build.cs.uni-paderborn.de/doc/sootoptions/#phase_16), the jimple annotation pack.
+1. [`jtp`](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/options/soot_options.htm#phase_14), the jimple transformation pack,
+2. [`jop`](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/options/soot_options.htm#phase_15), the jimple optimization pack, and
+3. [`jap`](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/options/soot_options.htm#phase_16), the jimple annotation pack.
 
 `jtp` is empty and enabled by default. This is usually where you want to place your intra-procedural analyses.
 
@@ -50,7 +50,7 @@ Similar to Soot’s whole-program packs, Soot then applies –again to each body
 
 `jap` is the annotation pack for Jimple. Here, annotations are added to each Jimple body that let you or others or a JVM assess the results of the optimizations. By default, this pack is enabled but all default phases in the pack are disabled. Hence, if you add your own analysis to this pack it will automatically be enabled by default.
 
-The following code snippet enabled the null pointer tagger and registers a new [`BodyTransformer`](https://soot-build.cs.uni-paderborn.de/doc/soot/soot/BodyTransformer.html) which prints out tags for each statement in every method:
+The following code snippet enabled the null pointer tagger and registers a new [`BodyTransformer`](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/jdoc/soot/BodyTransformer.html) which prints out tags for each statement in every method:
 
     public static void main(String[] args) {
       PackManager.v().getPack("jap").add(
@@ -81,7 +81,7 @@ Since a little more than a year, Soot has an additional pack, `db`, not shown on
 
 One other big point confusion is always which packs are enabled when. The following document explains all the settings in question and their defaults.
 
-* [Soot command line](https://soot-build.cs.uni-paderborn.de/doc/sootoptions/) (watch out for the `–W` and `–O` options)
+* [Soot command line](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/options/soot_options.htm) (watch out for the `–W` and `–O` options)
 `–O` will enable the packs bop, gop, jop and sop (i.e. sets e.g. `–p jop enabled:true`), `–W` enables `wjop` and `wsop`
 
 This document now also describes every single phase in every pack and its settings.
