@@ -27,3 +27,9 @@ The [JavaEE Entry Point Generator](https://github.com/uni-bremen-agst/javaee-ent
 ## JTDec
 
 [JTDec](http://pub.ist.ac.at/~akafshda/JTDec/) adds a tree-decomposition framework to Soot. It can be used to obtain small-width tree decompositions of Soot Methods and balance them so that they can be utilized for other analyses. 
+
+## Cheetah
+The Just-in-Time analysis concepts aims at making static analysis more usable to the end user, often the code developer. It allows analysis writers to encode prioritization properties into the analysis. At runtime, certain paths are analyzed before others, allowing important results to be returned first. [Cheetah](https://github.com/secure-software-engineering/cheetah) is an implementation of the Just-in-Time analysis concept for taint analysis for Android applications. It is integrated in the Eclipse IDE as a plugin.
+
+## VisuFlow
+[VisuFlow](https://github.com/VisuFlow) is a debugging environment designed to support static analysis writers understand and debug an analysis. It is written as an Eclipse plugin, and supports static data-flow analyses written on top of the Soot analysis framework.
