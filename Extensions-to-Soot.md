@@ -33,3 +33,9 @@ The Just-in-Time analysis concepts aims at making static analysis more usable to
 
 ## VisuFlow
 [VisuFlow](https://github.com/VisuFlow) is a debugging environment designed to support static analysis writers understand and debug an analysis. It is written as an Eclipse plugin, and supports static data-flow analyses written on top of the Soot analysis framework.
+
+## Boomerang
+[Boomerang](https://github.com/themaplelab/boomerang) is a demand-driven pointer analysis for Java built on top of Soot and Heros. Boomerang is context-,field, and flow-sensitive and efficiently answers pointer queries on demand. For a given variable at a statement, Boomerang computes (1) all potential objects a variable refers to a runtime (in form of their allocation statements) and (2) all *other* local variables pointing to the same objects.
+
+## IDE/AL
+[IDE/AL](https://github.com/themaplelab/ideal) builts on top of Boomerang and Heros and enables an alias-aware data-flow analysis, for instance, an alias-aware typestate analysis. IDE/AL automatically computes and constructs data-flow between aliases with a minimal overhead: Alias information is only compute where necessary.
