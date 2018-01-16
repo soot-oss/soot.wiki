@@ -5,8 +5,9 @@ Please visit the following to download the files:
 [http://htmlpreview.github.com/?https://github.com/Sable/soot/blob/develop/soot_download.html](http://htmlpreview.github.com/?https://github.com/Sable/soot/blob/develop/soot_download.html)
 
 For the people who wish to have the latest features, [Secure Software Engineering Group](http://sse.ec-spride.de/) at [Technische Universität Darmstadt](http://www.tu-darmstadt.de) provides a nightly build that is directly drawn from our Github repository. Usually the latest nightly build is the most stable version of Soot because tend to test code before we commit it. However, this may not always be true.
-You can find Soot release 3.0.1 [here](https://soot-build.cs.upb.de/public/origin/master/soot/soot-master/3.0.1/build/)
-You can find the nighty builds [here](https://soot-build.cs.upb.de/public/origin/develop/soot/soot-develop/build/).
+You can find:
+ - Soot release 3.0.1 [here](https://soot-build.cs.upb.de/public/origin/master/soot/soot-master/3.0.1/build/)
+ - nighty builds [here](https://soot-build.cs.upb.de/public/origin/develop/soot/soot-develop/build/).
 
 Now we are ready to give Soot a try!
 
