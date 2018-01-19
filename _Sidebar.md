@@ -4,9 +4,9 @@
 * [[Tutorials]]
 * **Reference Material**
   * [Command line options and Phase options](https://github.com/Sable/soot/wiki/Options-and-JavaDoc)
-  * [Soot API](http://sable.github.io/soot/)
+  * [Soot Homepage](http://sable.github.io/soot/)
+  * [Soot API (JavaDoc and Options)](https://github.com/Sable/soot/wiki/Options-and-JavaDoc)
   * [A Survivor's Guide to Java Program Analysis with Soot](http://www.brics.dk/SootGuide/)
-  * [JavaDoc](https://github.com/Sable/soot/wiki/Options-and-JavaDoc)
   * [Class Loading in Soot](https://github.com/Sable/soot/wiki/Class-loading-in-Soot)
   * [Using Geometric Encoding based Context Sensitive Points to Analysis (geomPTA)](https://github.com/Sable/soot/wiki/Using-Geometric-Encoding-based-Context-Sensitive-Points-to-Analysis-%28geomPTA%29)
 * **General Notions**
