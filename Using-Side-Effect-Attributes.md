@@ -6,7 +6,7 @@ Side-effect analysis provides an approximation of the set of memory locations th
 
 Soot can perform static analyses for computing side-effect information with different levels of precision. The simplest, least precise side-effect analysis computed in Soot uses Class Hierarchy Analysis (CHA) for an approximation of the call graph and method summaries of fields read and written. More precise (though more expensive) side-effect analyses make use of call graph and points-to information computed by Spark. The results of these analyses can then be encoded in class files as attributes, and ahead-of-time or JIT compilers can use it to improve optimizations such as common sub-expression elimination, load elimination, dead store removal and loop-invariant code motion.
 
-Soot also supports user-defined attributes. The process of adding new analyses and attributes is documented in [Adding attributes to class files via Soot](https://github.com/Sable/soot/wiki/Adding-attributes-to-class-files-via-Soot). 
+Soot also supports user-defined attributes. The process of adding new analyses and attributes is documented in [Adding attributes to class files via Soot](https://github.com/Sable/soot/wiki/Adding-attributes-to-class-files-%28Basic%29). 
 
 ## Annotation Options for Side-Effects in Soot
 
