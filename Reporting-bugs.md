@@ -4,7 +4,7 @@ We are trying our best to keep Soot as free of bugs as possible, but -hey- nobod
 
 ## Update Soot
 
-Make sure that your problem also appears with the latest version of Soot, i.e., the most recent [nightly build](https://ssebuild.cased.de/nightly/soot). We cannot support or provide bug fixes for older versions of Soot. If there is an issue preventing you from upgrading to the very latest version, please let us know.
+Make sure that your problem also appears with the latest version of Soot, i.e., the most recent [nightly build](https://soot-build.cs.uni-paderborn.de/public/origin/develop/soot/soot-develop/build/). We cannot support or provide bug fixes for older versions of Soot. If there is an issue preventing you from upgrading to the very latest version, please let us know.
 
 ## Search the tracker
 
