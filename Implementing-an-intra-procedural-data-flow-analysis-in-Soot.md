@@ -8,27 +8,27 @@ In the end, all you do is inspect the flow set before and after each statement. 
 
 ## 2. Forward, backward or branched?
 
-There exist three different kind of [FlowAnalysis](http://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/FlowAnalysis.html) implementations in Soot:
+There exist three different kind of [FlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/FlowAnalysis.html) implementations in Soot:
 
-* [ForwardFlowAnalysis](http://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardFlowAnalysis.html) – this analysis starts at the entry statement of a UnitGraph and propagates forward from there,
-* [BackwardsFlowAnalysis](http://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/BackwardFlowAnalysis.html) – this analysis starts at the exit node(s) of a Unit Graph and propagates back from there (as an alternative you can produce the [InverseGraph](http://www.sable.mcgill.ca/soot/doc/soot/toolkits/graph/InverseGraph.html) of your UnitGraph and use a ForwardFlowAnalysis; it does not matter); and
-* [ForwardBranchedFlowAnalysis](http://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardBranchedFlowAnalysis.html) – this is essentially a forward analysis but it allows you to propagate different flow sets into different branches. For instance, if you process a statement like `if(p!=null)` then you may propagate the into “p is not null” into the “then” branch and “p is null” into the ”else” branch.
+* [ForwardFlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardFlowAnalysis.html) – this analysis starts at the entry statement of a UnitGraph and propagates forward from there,
+* [BackwardsFlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/BackwardFlowAnalysis.html) – this analysis starts at the exit node(s) of a Unit Graph and propagates back from there (as an alternative you can produce the [InverseGraph](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/graph/InverseGraph.html) of your UnitGraph and use a ForwardFlowAnalysis; it does not matter); and
+* [ForwardBranchedFlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardBranchedFlowAnalysis.html) – this is essentially a forward analysis but it allows you to propagate different flow sets into different branches. For instance, if you process a statement like `if(p!=null)` then you may propagate the into “p is not null” into the “then” branch and “p is null” into the ”else” branch.
 
 What direction you want to use depends entirely on your analysis problem. In the following we assume that we want to do a forward analysis.
 
 ## 3. Implementing the analysis interface
 
-To implement a forward flow analysis, we subclass [ForwardFlowAnalysis](http://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardFlowAnalysis.html). A good example of what this could look like is [GuaranteedDefsAnalysis](https://svn.sable.mcgill.ca/soot/soot/releases/soot-2.3.0/src/soot/toolkits/scalar/GuaranteedDefs.java).
+To implement a forward flow analysis, we subclass [ForwardFlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardFlowAnalysis.html). A good example of what this could look like is [GuaranteedDefsAnalysis](https://svn.sable.mcgill.ca/soot/soot/releases/soot-2.3.0/src/soot/toolkits/scalar/GuaranteedDefs.java).
 Type parameters
 
 [ForwardFlowAnalysis](http://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardFlowAnalysis.html) is a generic class with two type parameters:
 
-* `N`: The _node_ type. Usually this will be [Unit](http://www.sable.mcgill.ca/soot/doc/soot/Unit.html) but in general you are also allowed to have flow analyses over graphs that hold other kind of nodes.
+* `N`: The _node_ type. Usually this will be [Unit](https://www.sable.mcgill.ca/soot/doc/soot/Unit.html) but in general you are also allowed to have flow analyses over graphs that hold other kind of nodes.
 * `A`: The _abstraction_ type. Oftentimes people use sets or maps as their abstraction but in general you can use anything you like. **Beware though, that your abstraction type must implement equals(..) and hashCode() correctly, so that Soot can determine when a fixed point has been reached!**
 
 ### Constructor
 
-You have to implement a constructor that at least takes a [DirectedGraph<N>](http://www.sable.mcgill.ca/soot/doc/soot/toolkits/graph/DirectedGraph.html) as an an argument (where N is your node type; see above) and passes this on to the super constructor. Also, you should call `doAnalysis()` at the end of your constructor, which will actually execute the flow analysis. Between the super constructor call and the call to `doAnalysis()` you can set up your own analysis data structures.
+You have to implement a constructor that at least takes a [DirectedGraph<N>](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/graph/DirectedGraph.html) as an an argument (where N is your node type; see above) and passes this on to the super constructor. Also, you should call `doAnalysis()` at the end of your constructor, which will actually execute the flow analysis. Between the super constructor call and the call to `doAnalysis()` you can set up your own analysis data structures.
 
 ### `newInitialFlow()` and `entryInitialFlow()`
 
@@ -47,7 +47,7 @@ The `merge(..)` method is used to merge flow sets at merge points of the control
 The last method one needs to implement is the method `flowThrough(..)`. This method implements your actual flow function. It takes three elements as inputs:
 
 * An in-set of type `A`.
-* The node that is to be processed. This is of type `N`, i.e. usually a [Unit](http://www.sable.mcgill.ca/soot/doc/soot/Unit.html).
+* The node that is to be processed. This is of type `N`, i.e. usually a [Unit](https://www.sable.mcgill.ca/soot/doc/soot/Unit.html).
 * An out-set of type `A`.
 
 The content of this method again depends entirely on your analysis and abstraction.
@@ -96,4 +96,4 @@ Soot will display the unit graph for the method that your are analyzing. You can
 
 ## Displaying analysis result as tags
 
-You can display the result of your analysis as tags. To do so, simply add a [Tag](http://www.sable.mcgill.ca/soot/doc/soot/tagkit/Tag.html) to any [Host](http://www.sable.mcgill.ca/soot/doc/soot/tagkit/Host.html) (e.g. a Statement). After Eclipse has executed your analysis, it will display the results stored in the tag when you hover over the tagged element with your mouse.
+You can display the result of your analysis as tags. To do so, simply add a [Tag](https://www.sable.mcgill.ca/soot/doc/soot/tagkit/Tag.html) to any [Host](https://www.sable.mcgill.ca/soot/doc/soot/tagkit/Host.html) (e.g. a Statement). After Eclipse has executed your analysis, it will display the results stored in the tag when you hover over the tagged element with your mouse.
