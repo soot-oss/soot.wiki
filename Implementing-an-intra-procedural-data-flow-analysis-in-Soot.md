@@ -1,6 +1,6 @@
 ## 1. What is an intra-procedural data-flow analysis anyway?
 
-The [Wikipedia page](http://en.wikipedia.org/wiki/Dataflow_analysis) describes it quite alright: an intra-procedural data-flow analysis operates on a control-flow graph – called [UnitGraph](http://www.sable.mcgill.ca/soot/doc/soot/toolkits/graph/UnitGraph.html) in Soot – for a single method. A unit graph contains statements as nodes, and there is an edge between two nodes if control can flow from the statement represented by the source node to the statement represented by the target node.
+The [Wikipedia page](http://en.wikipedia.org/wiki/Dataflow_analysis) describes it quite alright: an intra-procedural data-flow analysis operates on a control-flow graph – called [UnitGraph](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/graph/UnitGraph.html) in Soot – for a single method. A unit graph contains statements as nodes, and there is an edge between two nodes if control can flow from the statement represented by the source node to the statement represented by the target node.
 
 A data-flow analysis associates two elements with each node in the unit graph, usually two so-called flow sets: one in-set and one out-set. These sets are (1) initialized, then (2) propagated through the unit graph along statement nodes until (3) a fixed point is reached.
 
