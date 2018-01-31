@@ -1,7 +1,7 @@
 In Soot we have added support for reading and writing Dalvik bytecode with Soot. This supports consists of two major modules. One is called [Dexpler](http://dl.acm.org/citation.cfm?doid=2259051.2259056), mainly developed by a group around [Alexandre Bartel](http://www.abartel.net/), and with some enhancements by Ben Bellamy, Eric Bodden as well as Frank Hartmann and Michael Markert. Dexpler converts Dalvik bytecode into Jimple’s three-address code. 
 
 ## How to instrument
-First grab the latest version of Soot, for instance our [nightly build](https://ssebuild.cased.de/nightly/soot/). Also check out the directory at [https://github.com/Sable/android-platforms](https://github.com/Sable/android-platforms). This directory contains different versions of the Android standard library that Soot requires for resolving types of apps you analyze or instrument.
+First grab the latest version of Soot, for instance our [nightly build](https://soot-build.cs.uni-paderborn.de/public/origin/develop/soot/soot-develop/build/). Also check out the directory at [https://github.com/Sable/android-platforms](https://github.com/Sable/android-platforms). This directory contains different versions of the Android standard library that Soot requires for resolving types of apps you analyze or instrument.
 Next we implement a driver class with a main method into which we stick the following code:
 
     //prefer Android APK files// -src-prec apk
