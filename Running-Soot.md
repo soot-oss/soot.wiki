@@ -2,7 +2,7 @@ Contributed by Eric Bodden, [GitHub account](https://github.com/ericbodden)
 ### **Download Jar Files**
 The first step is to download the Soot .jar file. You can download the latest release version of Soot from the Soot download page. In case, if you wish to download Soot, Jasmin, Polyglot package separately there are also options available on the page.
 Please visit the following to download the files:
-[http://htmlpreview.github.com/?https://github.com/Sable/soot/blob/develop/soot_download.html](http://htmlpreview.github.com/?https://github.com/Sable/soot/blob/develop/soot_download.html)
+[Soot Downloads](https://www.sable.mcgill.ca/soot/soot_download.html)
 
 For the people who wish to have the latest features, [Secure Software Engineering Group](http://sse.ec-spride.de/) at [Technische Universität Darmstadt](http://www.tu-darmstadt.de) provides a nightly build that is directly drawn from our Github repository. Usually the latest nightly build is the most stable version of Soot because tend to test code before we commit it. However, this may not always be true.
 You can find:
