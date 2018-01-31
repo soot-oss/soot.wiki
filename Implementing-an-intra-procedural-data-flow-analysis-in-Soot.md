@@ -21,7 +21,7 @@ What direction you want to use depends entirely on your analysis problem. In the
 To implement a forward flow analysis, we subclass [ForwardFlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardFlowAnalysis.html). A good example of what this could look like is [GuaranteedDefsAnalysis](https://svn.sable.mcgill.ca/soot/soot/releases/soot-2.3.0/src/soot/toolkits/scalar/GuaranteedDefs.java).
 Type parameters
 
-[ForwardFlowAnalysis](http://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardFlowAnalysis.html) is a generic class with two type parameters:
+[ForwardFlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardFlowAnalysis.html) is a generic class with two type parameters:
 
 * `N`: The _node_ type. Usually this will be [Unit](https://www.sable.mcgill.ca/soot/doc/soot/Unit.html) but in general you are also allowed to have flow analyses over graphs that hold other kind of nodes.
 * `A`: The _abstraction_ type. Oftentimes people use sets or maps as their abstraction but in general you can use anything you like. **Beware though, that your abstraction type must implement equals(..) and hashCode() correctly, so that Soot can determine when a fixed point has been reached!**
@@ -52,7 +52,7 @@ The last method one needs to implement is the method `flowThrough(..)`. This met
 
 The content of this method again depends entirely on your analysis and abstraction.
 
-That’s it really. Again, a good example is [GuaranteedDefsAnalysis](https://svn.sable.mcgill.ca/soot/soot/releases/soot-2.3.0/src/soot/toolkits/scalar/GuaranteedDefs.java). To see all flow-analysis implementations in Soot, browse [all sub-classes of FlowAnalysis](http://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/FlowAnalysis.html).
+That’s it really. Again, a good example is [GuaranteedDefsAnalysis](https://svn.sable.mcgill.ca/soot/soot/releases/soot-2.3.0/src/soot/toolkits/scalar/GuaranteedDefs.java). To see all flow-analysis implementations in Soot, browse [all sub-classes of FlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/FlowAnalysis.html).
 
 ## 4. Debugging your flow analysis in Eclipse
 
