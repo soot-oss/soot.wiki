@@ -24,25 +24,26 @@ and outputs any of its intermediate representations. By invoking Soot with the -
     java soot.Main --help
     ...
     Output Options:
+    -d DIR -output-dir DIR      Store output files in DIR
     -f FORMAT -output-format FORMAT
-    Set output format for Soot 
-    J jimple                    Produce .jimple Files 
-    j jimp                      Produce .jimp (abbreviated Jimple) files 
-    S shimple                   Produce .shimple files 
-    s shimp                     Produce .shimp (abbreviated Shimple) files 
-    B baf                       Produce .baf files 
-    b                           Produce .b (abbreviated Baf) files 
-    G grimple                   Produce .grimple files 
-    g grimp                     Produce .grimp (abbreviated Grimp) files 
-    X xml                       Produce .xml Files 
-    dex                         Produce Dalvik Virtual Machine files 
-    n none                      Produce no output 
-    jasmin                      Produce .jasmin files 
-    c class (default)           Produce .class Files 
-    d dava                      Produce dava-decompiled .java files 
+                                Set output format for Soot
+    J jimple                    Produce .jimple Files
+    j jimp                      Produce .jimp (abbreviated Jimple) files
+    S shimple                   Produce .shimple files
+    s shimp                     Produce .shimp (abbreviated Shimple) files
+    B baf                       Produce .baf files
+    b                           Produce .b (abbreviated Baf) files
+    G grimple                   Produce .grimple files
+    g grimp                     Produce .grimp (abbreviated Grimp) files
+    X xml                       Produce .xml Files
+    dex                         Produce Dalvik Virtual Machine files
+    force-dex                   Produce Dalvik DEX files
+    n none                      Produce no output
+    jasmin                      Produce .jasmin files
+    c class (default)           Produce .class Files
+    d dava                      Produce dava-decompiled .java files
     t template                  Produce .java files with Jimple templates. 
     ...
-
 There are six intermediate representations currently being used in Soot: baf, jimple, shimple, grimp, jasmin, and classfiles. A brief explanation of each form follows:
 
 * `baf`
