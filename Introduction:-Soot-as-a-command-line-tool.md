@@ -29,7 +29,7 @@ Ok, so it seems to be working but what can we do with it now? Let’s have a loo
     -coffi                       Use the good old Coffi front end for parsing
                                  Java bytecode (instead of using ASM).
     -asm-backend                 Use the ASM back end for generating Java
-                               bytecode (instead of using Jasmin).
+                                 bytecode (instead of using Jasmin).
     -h -help                     Display help and exit
     -pl -phase-list              Print list of available phases
     -ph PHASE -phase-help PHASE  Print help for specified PHASE
@@ -130,7 +130,7 @@ So what does that do? Basically this option tells Soot: “Well, I really don’
 
 **Important note for Windows users**
 Soot will treat drive letters correctly, but under Windows the path separator must be a backslash, not a forward slash.
-And the path separator should be ';'(semi-colon) instead of ':'(colon).
+And the path separator should be ';' (semi-colon) instead of ':' (colon).
 
 ## Processing entire directories
 
