@@ -69,7 +69,7 @@ This causes Soot to insert a `System.out.println("HELLO")` just before the metho
 
 Last but not least, don’t forget to actually call Soot’s main method:
 
-    soot.Main.main(args);1
+    soot.Main.main(args);
 
 And that’s it! Piece of cake, isn’t it? All you now need to do is run your driver class with the following arguments:
 
