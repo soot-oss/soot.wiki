@@ -87,7 +87,7 @@ In the example, there is one trap:
 
 ## Units
 
-The most interesting part of a `Body is` its chain of `Unit`s. This is the actual code contained in the `Body`. Jimple provides the `Stmt` implementation of `Unit`, while Grimp provides the `Inst` implementation. This reflects the fact that each IR has its own notion of statement.
+The most interesting part of a `Body` is its chain of `Unit`s. This is the actual code contained in the `Body`. Jimple provides the `Stmt` implementation of `Unit`, while Grimp provides the `Inst` implementation. This reflects the fact that each IR has its own notion of statement.
 
 An example of a Jimple Stmt is the `AssignStmt`, which represents a Jimple assignment statement. One `AssignStmt` would be:
 
