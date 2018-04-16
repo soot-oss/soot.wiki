@@ -42,7 +42,7 @@ You will require three files from the directory directory [codingstyle]() namely
 Go to _Windows -> Preferences -> Java -> Code Style_ -> Formatter, click on "Import" and select the [soot_eclipse_formatter.xml]() file from the directory [codingstyle]().
 
 ### Step 3.
-Go to _Windows -> Preferences -> Java -> Code Style -> Organize Imports_, click on "Import" and select the [soot_eclipse_importorder.importorder]() file from the directory [codingstyle]().
+Go to _Windows -> Preferences -> Java -> Code Style -> Organize Imports_, click on "Import" and select the [soot_eclipse_import.importorder]() file from the directory [codingstyle]().
 Change the values in the fields for "Number of imports needed for .* " and "Number of static imports needed for .* " to 999. And click "Apply and close".
 
 ### Step 4.
