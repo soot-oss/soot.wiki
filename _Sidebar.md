@@ -41,8 +41,8 @@
   * [Building Soot with Eclipse](https://github.com/Sable/soot/wiki/Building-Soot-with-Eclipse)
   * [Building Soot with IntelliJ IDEA](https://github.com/Sable/soot/wiki/Building-Soot-with-IntelliJ-IDEA)
 * **Coding Conventions**
-  * [Formatting for Eclipse]()
-  * [Formatting for IntelliJ]
+  * [Formatting for Eclipse](https://github.com/Sable/soot/wiki/Formatting-for-Eclipse)
+  * [Formatting for IntelliJ]()
 * [Contributing to Soot](https://github.com/Sable/soot/wiki/Contributing-to-Soot)
 * [Updating the Soot Web Page](https://github.com/Sable/soot/wiki/Updating-the-Soot-web-page)
 * [Reporting Bugs](https://github.com/Sable/soot/wiki/Reporting-bugs)
