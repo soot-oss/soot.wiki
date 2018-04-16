@@ -32,9 +32,9 @@ The coding conventions defined in soot_checkstyle_checks.xml are automatically c
 </plugin>
 ```
 You will require three files from the directory directory [codingstyle]() namely, 
-* [eclipse_code_cleanup.xml](); 
-* [soot_eclipse_formatter.xml]() and 
-* [soot_eclipse_importorder.importorder]().
+* [eclipse_code_cleanup.xml]()
+* [soot_eclipse_formatter.xml]() 
+* [soot_eclipse_importorder.importorder]()
 
 
 ### Step 1.
