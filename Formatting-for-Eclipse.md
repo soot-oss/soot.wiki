@@ -1,4 +1,4 @@
-To apply automatic formatting and style enforcement according to our guidelines with ecplise, you will require three files from the [codingstyle]() directoy: [eclipse_code_cleanup.xml](), [soot_eclipse_formatter.xml]() and [soot_eclipse_importorder.importorder]().
+To apply automatic formatting and style enforcement according to our guidelines with Eclipse, you will require three files from the [codingstyle]() directoy: [eclipse_code_cleanup.xml](), [soot_eclipse_formatter.xml]() and [soot_eclipse_importorder.importorder]().
 
 ## Setup
 
