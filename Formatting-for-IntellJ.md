@@ -34,7 +34,7 @@ The coding conventions defined in soot_checkstyle_checks.xml are automatically c
 You will require three files from the directory directory [codingstyle]() namely, 
 * [eclipse_code_cleanup.xml]()
 * [soot_eclipse_formatter.xml]() 
-* [soot_eclipse_importorder.importorder]()
+* [soot_eclipse_import.importorder]()
 
 
 ### Step 1.
