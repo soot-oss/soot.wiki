@@ -43,10 +43,10 @@ Go to _Windows -> Preferences -> Java -> Code Style_ -> Formatter, click on "Imp
 
 ### Step 3.
 Go to _Windows -> Preferences -> Java -> Code Style -> Organize Imports_, click on "Import" and select the [soot_eclipse_importorder.importorder]() file from the directory [codingstyle]().
-Change the values in the fields for "Number of imports needed for .*" and "Number of static imports needed for .*" to 999. And click "Apply and close".
+Change the values in the fields for "Number of imports needed for .* " and "Number of static imports needed for .* " to 999. And click "Apply and close".
 
 ### Step 4.
-In Package Explorer, rightclick on the directory src/main/java, navigate to _Source -> Clean Up_ and select "_Use configured profile_" (eclipse-cs soot). Click next to preview the changes and finish to apply them.
+In Package Explorer, right click on the directory src/main/java, navigate to _Source -> Clean Up_ and select "_Use configured profile_" (eclipse-cs soot). Click next to preview the changes and finish to apply them.
 
 ### Step 5.
 Similary, in Package Explorer right click on the directory src/main/java, navigate to _Source -> Format_.
