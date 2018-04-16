@@ -29,4 +29,6 @@ Just as above, right click on the directory **src/main/java**, navigate to _Sour
 
 
 After following the above 6 steps, you can now validate the formatting against the checkstyle configurations by executing `mvn validate`. Violations to the style conventions will be reported.
-Eclipse also has a plugin that can automatically execute checkstyle and report violations in the background. Having Soot configured as Maven project, installing the [M2E Checkstyle Plugin](https://marketplace.eclipse.org/content/m2e-code-quality) should be sufficient.
+
+
+Eclipse also has a plugin that can automatically execute Checkstyle and report violations in the background. Having Soot configured as Maven project, installing the [M2E Checkstyle Plugin](https://marketplace.eclipse.org/content/m2e-code-quality) should be sufficient.
