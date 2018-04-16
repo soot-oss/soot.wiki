@@ -6,5 +6,5 @@ Git should be able to automatically merge all formatting changes to files that w
 2. Merge your code with the remote code using a merge tool 
 3. Pull our formatting changes `git pull xxx` and manually merge small changes but throw away remote files with a large number of changes (keeping your own).
 4. Apply formatting as stated in our formatting tutorials ([Eclipse](https://github.com/Sable/soot/wiki/Formatting-for-Eclipse), [IntelliJ Idea](https://github.com/Sable/soot/wiki/Formatting-for-IntelliJ))
-5. Validate the state of your revision with `mvn validate` and fix potential styling issues.
+5. Validate the state of your revision with `mvn validate` and fix potential styling issues
 6. Pull and merge changes after the formatting commit `git pull`
