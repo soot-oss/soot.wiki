@@ -1,0 +1,33 @@
+To apply automatic formatting and style enforcement according to our guidelines with IntelliJ, you will require the [Eclipse Code Formatter Plugin](https://plugins.jetbrains.com/plugin/6546-eclipse-code-formatter) for IntelliJ, and two files from the [codingstyle]() directoy: [soot_eclipse_formatter.xml]() and [soot_eclipse_importorder.importorder]().
+
+## Setup
+
+> NOTE: Before starting the following steps, ensure that you follow Step1. (using Eclipse) of the "Setup" section on the [Formatting for Eclipse](https://github.com/Sable/soot/wiki/Formatting-for-Eclipse) page.
+
+### Step 1.
+ Once you open the project in Eclipse, go to _File -> Settings -> Other Settings -> Eclipse Code Formatter, select "Use the Eclipse code formatter" radio button.
+
+### Step 2.
+Import the "Eclipse Java Formatter config file", by clicking on browse and selecting the path for [soot_eclipse_formatter.xml]() file.
+Check "Optimize Imports", and load the import order configuration from [soot_eclipse_import.importorder]() file in the directory [codingstyle]().
+
+### Step 3.
+Go to _File -> Settings -> Editor -> Code Style -> Java -> Imports_. 
+Check "Use single class imports".
+Ensure there is no package in the table "Packages to use Imports with .*". If there are, remove them.
+Change the values in the fields for "Class count to use import with '*' " and "Names count to use import with '*' " to 999. And click "Apply".
+
+## Apply
+
+In Package Explorer, right click on the directory **src/main/java**, and click "Reformat code".
+Check the options "Include subdirectories" and "Optimize imports".
+Ensure that the "Rearrange entries" option is **unchecked**.
+Click "Run".
+
+***
+
+
+After following the above steps, you can now validate the formatting against the checkstyle configurations by executing `mvn validate`. Violations to the style conventions will be reported.
+
+
+IntelliJ also has a plugin that can automatically execute Checkstyle and report violations in the background. Having Soot configured as Maven project, installing the [CheckStyle-IDEA Plugin](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea) should be sufficient.
