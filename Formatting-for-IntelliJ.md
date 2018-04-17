@@ -5,7 +5,7 @@ To apply automatic formatting and style enforcement according to our guidelines 
 > NOTE: Before starting the following steps, ensure that you follow Step1. (using Eclipse) of the "Setup" section on the [Formatting for Eclipse](https://github.com/Sable/soot/wiki/Formatting-for-Eclipse) page.
 
 ### Step 1.
- Once you open the project in Eclipse, go to _File -> Settings -> Other Settings -> Eclipse Code Formatter, select "Use the Eclipse code formatter" radio button.
+ Once you open the project in Eclipse, go to _File -> Settings -> Other Settings -> Eclipse Code Formatter_, select "Use the Eclipse code formatter" radio button.
 
 ### Step 2.
 Import the "Eclipse Java Formatter config file", by clicking on browse and selecting the path for [soot_eclipse_formatter.xml]() file.
@@ -19,10 +19,16 @@ Change the values in the fields for "Class count to use import with '*' " and "N
 
 ## Apply
 
+### Step 1.
 In Package Explorer, right click on the directory **src/main/java**, and click "Reformat code".
+
+### Step 2.
 Check the options "Include subdirectories" and "Optimize imports".
 Ensure that the "Rearrange entries" option is **unchecked**.
+
+### Step 3.
 Click "Run".
+Now IntelliJ will start formatting the selected directory, it will take a few minutes to complete.
 
 ***
 
