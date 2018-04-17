@@ -14,7 +14,7 @@ Check "Optimize Imports", and load the import order configuration from [soot_ecl
 ### Step 3.
 Go to _File -> Settings -> Editor -> Code Style -> Java -> Imports_. <br>
 Check "Use single class imports". <br>
-Ensure there is no package in the table "Packages to use Imports with .*". If there are, remove them.
+Ensure there is no package in the table "Packages to use Imports with .* ". If there are, remove them.
 Change the values in the fields for "Class count to use import with '*' " and "Names count to use import with '*' " to 999. And click "Apply".
 
 ## Apply
@@ -24,7 +24,7 @@ In Package Explorer, right click on the directory **src/main/java**, and click "
 
 ### Step 2.
 Check the options "Include subdirectories" and "Optimize imports". <br>
-Ensure that the "Rearrange entries" option is **unchecked**.
+Ensure that the option "Rearrange entries" is **unchecked**.
 
 ### Step 3.
 Click "Run".<br>
