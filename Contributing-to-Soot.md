@@ -16,7 +16,7 @@ Tutorials on how to apply automatic formatting and style enhancements can be fou
 
 Formatting is checked by the Maven Checkstyle plugin. One can run the checks by invoking `mvn validate`. Since the checks are performed in Maven's validate phase, each subsequent phase will also fail if the codebase does not comply to our coding style guidelines. If one wants to ignore styling issues during building, it is sufficient to change the `failsOnError` property of the `maven-checkstyle-plugin` plguin to `false`. However, if you want to feed back your code as a pull request, make sure to apply formatting and that executing `maven test` successfully terminates (with `failOnError` set).
 
-Note: If you already have a fork of Soot and need to merge our changes to the formatting, [this](https://github.com/Sable/soot/wiki/Merging-changes-after-introduction-of-formatting-guidelines) might help.
+> Note: If you already have a fork of Soot and need to merge our changes to the formatting, [this](https://github.com/Sable/soot/wiki/Merging-changes-after-introduction-of-formatting-guidelines) might help.
 
 ## Mailing List  
 
