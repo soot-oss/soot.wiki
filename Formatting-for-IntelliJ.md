@@ -5,7 +5,7 @@ To apply automatic formatting and style enforcement according to our guidelines 
 > NOTE: Before starting the following steps, ensure that you follow Step1. (using Eclipse) of the "Setup" section on the [Formatting for Eclipse](https://github.com/Sable/soot/wiki/Formatting-for-Eclipse) page.
 
 ### Step 1.
- Once you open the project in Eclipse, go to _File -> Settings -> Other Settings -> Eclipse Code Formatter_, select "Use the Eclipse code formatter" radio button.
+Once you have installed the [Eclipse Code Formatter Plugin](https://plugins.jetbrains.com/plugin/6546-eclipse-code-formatter) and opened the project in IntelliJ, go to _File -> Settings -> Other Settings -> Eclipse Code Formatter_, select "Use the Eclipse code formatter" radio button.
 
 ### Step 2.
 Import the "Eclipse Java Formatter config file", by clicking on browse and selecting the path for [soot_eclipse_formatter.xml]() file. <br>
