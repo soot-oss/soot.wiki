@@ -19,7 +19,7 @@ Change the values in the fields for "Number of imports needed for .* " and "Numb
 In Package Explorer, right click on the directory **src/main/java**, navigate to _Source -> Clean Up_ and select "_Use configured profile_" (eclipse-cs soot). Click next to preview the changes and finish to apply them.
 
 ### Step 2.
-Similary, in Package Explorer right click on the directory **src/main/java**, navigate to _Source -> Format_.
+Similarly, in Package Explorer right click on the directory **src/main/java**, navigate to _Source -> Format_.
 
 ### Step 3.
 Just as above, right click on the directory **src/main/java**, navigate to _Source -> Organize Import_.
