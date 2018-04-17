@@ -8,12 +8,12 @@ To apply automatic formatting and style enforcement according to our guidelines 
  Once you open the project in Eclipse, go to _File -> Settings -> Other Settings -> Eclipse Code Formatter_, select "Use the Eclipse code formatter" radio button.
 
 ### Step 2.
-Import the "Eclipse Java Formatter config file", by clicking on browse and selecting the path for [soot_eclipse_formatter.xml]() file.
+Import the "Eclipse Java Formatter config file", by clicking on browse and selecting the path for [soot_eclipse_formatter.xml]() file. <br>
 Check "Optimize Imports", and load the import order configuration from [soot_eclipse_import.importorder]() file in the directory [codingstyle]().
 
 ### Step 3.
-Go to _File -> Settings -> Editor -> Code Style -> Java -> Imports_. 
-Check "Use single class imports".
+Go to _File -> Settings -> Editor -> Code Style -> Java -> Imports_. <br>
+Check "Use single class imports". <br>
 Ensure there is no package in the table "Packages to use Imports with .*". If there are, remove them.
 Change the values in the fields for "Class count to use import with '*' " and "Names count to use import with '*' " to 999. And click "Apply".
 
@@ -23,11 +23,11 @@ Change the values in the fields for "Class count to use import with '*' " and "N
 In Package Explorer, right click on the directory **src/main/java**, and click "Reformat code".
 
 ### Step 2.
-Check the options "Include subdirectories" and "Optimize imports".
+Check the options "Include subdirectories" and "Optimize imports". <br>
 Ensure that the "Rearrange entries" option is **unchecked**.
 
 ### Step 3.
-Click "Run".
+Click "Run".<br>
 Now IntelliJ will start formatting the selected directory, it will take a few minutes to complete.
 
 ***
