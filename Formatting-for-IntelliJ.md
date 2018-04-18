@@ -20,13 +20,19 @@ Change the values in the fields for "Class count to use import with .* " and "Na
 ## Apply
 
 ### Step 1.
-In Package Explorer, right click on the directory **src/main/java**, and click "Reformat code".
+In Package Explorer, right click on the directory **src/main/java**, and navigate to _Analyze -> Run inspection by name..._. <br>
+Type "Control Flow statements without braces" and hit enter.
+Ensure that the scope is set to "Directory '...\src\main\java [soot]'" in the dialog box that appears, and click "Ok".
 
 ### Step 2.
+In Inspection results, if any problem is reported, click "Add braces to statement".
+
+### Step 3.
+In Package Explorer, right click on the directory **src/main/java**, and click "Reformat code". <br>
 Check the options "Include subdirectories" and "Optimize imports". <br>
 Ensure that the option "Rearrange entries" is **unchecked**.
 
-### Step 3.
+### Step 4.
 Click "Run".<br>
 Now IntelliJ will start formatting the selected directory, it will take a few minutes to complete.
 
