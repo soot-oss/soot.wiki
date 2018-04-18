@@ -19,6 +19,7 @@ Thus, we recommend using java >= 1.8.0_144.
 The first step is to download Soot latest develop branch.
 ```
 git clone https://github.com/Sable/soot.git
+cd soot
 git checkout develop
 ```
 
