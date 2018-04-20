@@ -2,7 +2,7 @@ If you forked and modified Soot before the introduction of our coding-style guid
 
 Git should be able to automatically merge all formatting changes to files that weren't touched in your version of Soot's codebase. Also, files with small changes should be easy to merge. However, if you made huge changes to some files, it might make more sense to throw away the remote files, keep your own versions and apply the auto formatting to your files afterward.
 
-> Note: `<remote>` denotes the git remote pointing to this repository. If you just pulled from our repository, `<remote>` will most likely be `origin`.
+> Note: `<remote>` denotes the git remote pointing to this repository. If you just cloned our repository, `<remote>` will most likely be `origin`.
 
 1. Pull the commit previous to our formatting commit: `git pull <remote> 5c8bfba2594942e89be978167febf533177879bd`
 2. Merge your code with the remote code using a merge tool. To omit merging the auto generated files run
