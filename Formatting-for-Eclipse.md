@@ -24,6 +24,7 @@ Similarly, in Package Explorer right click on the directory **src/main/java**, n
 ### Step 3.
 Just as above, right click on the directory **src/main/java**, navigate to _Source -> Organize Import_.
 
+> Note: This will apply the automatic formatting to all source files. For new files, it is sufficient to run these steps on the new files only. Eclipse can automatically do this by configuring format-on-save operation. Format-on-save will not run `clean up`. We suggest running `clean up` before every commit.
 
 ***
 
