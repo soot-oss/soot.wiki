@@ -18,9 +18,9 @@ Compliance with our guidelines is checked by the Maven Checkstyle plugin. One ca
 By default, Maven will not fail but only report violations to our guidelines. However, our build server will reject the build if a pull request with existing violations is checked in. To mimic this behavior execute Maven with the `-Dcheckstyle.failOnViolation=true` argument.
 To disable the style checks completely (e.g., to improve build performance) use Maven's `-Dcheckstyle.skip` argument.
 
-**Make sure that `mvn test -Dcheckstyle.failOnViolation=true` terminates successfully before setting up a pull request or committing to the repository directly**
+**Make sure that `mvn test -Dcheckstyle.failOnViolation=true` terminates successfully before setting up a pull request or committing to the repository directly!**
 
-> Note: If you already have a fork of Soot and need to merge our changes to the formatting, [this](https://github.com/Sable/soot/wiki/Merging-changes-after-introduction-of-formatting-guidelines) might help.
+> Note: If you already have a fork of Soot and need to merge our formatting changes, [this](https://github.com/Sable/soot/wiki/Merging-changes-after-introduction-of-formatting-guidelines) might help.
 
 ## Mailing List  
 
