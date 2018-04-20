@@ -4,7 +4,7 @@ To apply automatic formatting and style enforcement according to our guidelines 
 
 ### Step 1.
  Once you open the project in Eclipse, go to _Windows -> Preferences -> Java -> Code Style -> Clean Up_, click on 
-"Import" and select the [eclipse_code_cleanup]() file from the directory [codingstyle]().
+"Import" and select the [eclipse_code_cleanup.xml]() file from the directory [codingstyle]().
 
 ### Step 2.
 Go to _Windows -> Preferences -> Java -> Code Style_ -> Formatter, click on "Import" and select the [soot_eclipse_formatter.xml]() file from the directory [codingstyle]().
