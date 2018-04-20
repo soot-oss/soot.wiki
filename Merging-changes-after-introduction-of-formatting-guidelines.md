@@ -17,6 +17,7 @@ git checkout --ours src/main/java/*
 git add src/main/java/*
 ```
  to keep your changes in source files that cannot be automatically merged and throw away our formatting changes.
+
 5. Merge all other conficts and run `mvn validate` to see which of your changes violate our guidelines.
 6. Apply formatting as stated in our formatting tutorials ([Eclipse](https://github.com/Sable/soot/wiki/Formatting-for-Eclipse), [IntelliJ Idea](https://github.com/Sable/soot/wiki/Formatting-for-IntelliJ))
 7. Validate the state of your revision with `mvn validate` and fix remaining styling issues
