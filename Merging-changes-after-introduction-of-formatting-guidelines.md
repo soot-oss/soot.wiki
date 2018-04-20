@@ -21,5 +21,6 @@ git add src/main/java/*
 5. Merge all other conficts and run `mvn validate` to see which of your changes violate our guidelines.
 6. Apply formatting as stated in our formatting tutorials ([Eclipse](https://github.com/Sable/soot/wiki/Formatting-for-Eclipse), [IntelliJ Idea](https://github.com/Sable/soot/wiki/Formatting-for-IntelliJ))
 7. Validate the state of your revision with `mvn validate` and fix remaining styling issues
-8. Pull and merge changes after the formatting commit `git pull <remote> develop`
-9. Run `mvn test -Dcheckstyle.failOnViolation=true` to check if everything worked out (This wil also recreate the generated files for your configuration)
+8. Commit your changes
+9. Pull and merge changes after the formatting commit `git pull <remote> develop`
+10. Run `mvn test -Dcheckstyle.failOnViolation=true` to check if everything worked out (This wil also recreate the generated files for your configuration)
