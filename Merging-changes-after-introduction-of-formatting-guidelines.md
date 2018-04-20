@@ -10,10 +10,15 @@ Git should be able to automatically merge all formatting changes to files that w
 git checkout --theirs src/main/generated/*
 git add src/main/generated/*
 ```
-
-and then re-generating those by invoking `mvn compile`)
-
-3. Pull our formatting changes `git pull <remote> ae1cf8c4126771873414a127b89e59d0ba4c0d57` and manually merge small changes but throw away remote files with a large number of changes (keeping your own).
-4. Apply formatting as stated in our formatting tutorials ([Eclipse](https://github.com/Sable/soot/wiki/Formatting-for-Eclipse), [IntelliJ Idea](https://github.com/Sable/soot/wiki/Formatting-for-IntelliJ))
-5. Validate the state of your revision with `mvn validate` and fix potential styling issues
-6. Pull and merge changes after the formatting commit `git pull <remote> develop`
+3. When successfully merged, commit your changes
+4. Pull our formatting changes `git pull <remote> ae1cf8c4126771873414a127b89e59d0ba4c0d57`. Then run 
+```
+git checkout --ours src/main/java/*
+git add src/main/java/*
+```
+ to keep your changes in source files that cannot be automatically merged and throw away our formatting changes.
+5. Merge all other conficts and run `mvn validate` to see which of your changes violate our guidelines.
+6. Apply formatting as stated in our formatting tutorials ([Eclipse](https://github.com/Sable/soot/wiki/Formatting-for-Eclipse), [IntelliJ Idea](https://github.com/Sable/soot/wiki/Formatting-for-IntelliJ))
+7. Validate the state of your revision with `mvn validate` and fix remaining styling issues
+8. Pull and merge changes after the formatting commit `git pull <remote> develop`
+9. Run `mvn test -Dcheckstyle.failOnViolation=true` to check if everything worked out (This wil also recreate the generated files for your configuration)
