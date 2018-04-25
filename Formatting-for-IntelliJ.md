@@ -6,8 +6,8 @@ To apply automatic formatting and style enforcement according to our guidelines 
 Once you have installed the [Eclipse Code Formatter Plugin](https://plugins.jetbrains.com/plugin/6546-eclipse-code-formatter) and opened the project in IntelliJ, go to _File -> Settings -> Other Settings -> Eclipse Code Formatter_, select "Use the Eclipse code formatter" radio button.
 
 ### Step 2.
-Import the "Eclipse Java Formatter config file", by clicking on browse and selecting the path for [soot_eclipse_formatter.xml]() file. <br>
-Check "Optimize Imports", and load the import order configuration from [soot_eclipse_import.importorder]() file in the directory [codingstyle]().
+Import the "Eclipse Java Formatter config file", by clicking on browse and selecting the path for [soot_eclipse_formatter.xml](https://github.com/Sable/soot/blob/develop/codingstyle/soot_eclipse_formatter.xml) file. <br>
+Check "Optimize Imports", and load the import order configuration from [soot_eclipse_import.importorder](https://github.com/Sable/soot/blob/develop/codingstyle/soot_eclipse_import.importorder) file in the directory [codingstyle](https://github.com/Sable/soot/tree/develop/codingstyle).
 
 ### Step 3.
 Go to _File -> Settings -> Editor -> Code Style -> Java -> Imports_. <br>
