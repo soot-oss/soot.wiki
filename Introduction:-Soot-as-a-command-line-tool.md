@@ -100,7 +100,7 @@ What went wrong? Well, you tried to use `~` because that points to your home dir
 
 The second option is to use `–pp`:
 
-    $ java -cp sootclasses-trunk-jar-with-dependencies.jar -cp . -pp A B
+    $ java -cp sootclasses-trunk-jar-with-dependencies.jar soot.Main -cp . -pp A B
     Soot started on Tue Feb 20 06:13:51 CET 2018
     Transforming A...
     Transforming B...
@@ -126,7 +126,7 @@ The third way (not recommended) to make Soot sort of happy is the option `–all
     Soot finished on Tue Feb 20 06:15:40 CET 2018
     Soot has run for 0 min. 0 sec.
 
-So what does that do? Basically this option tells Soot: “Well, I really don’t want to give you the classes you are missing (maybe because you just don’t have those classes) but please make the best effort even without them.” Soot creates a “phantom class” for each class that it cannot resolve and tells you about it. Note that this approach is very limited and in many cases does not lead to the results you need. Only use this option if you know what you are doing
+So what does that do? Basically, this option tells Soot: “Well, I really don’t want to give you the classes you are missing (maybe because you just don’t have those classes) but please make the best effort even without them.” Soot creates a “phantom class” for each class that it cannot resolve and tells you about it. Note that this approach is very limited and in many cases does not lead to the results you need. Only use this option if you know what you are doing
 
 **Important note for Windows users**
 Soot will treat drive letters correctly, but under Windows the path separator must be a backslash, not a forward slash.
