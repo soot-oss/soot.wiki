@@ -9,17 +9,22 @@ All our nightly tests and builds operate on develop branch.
 
 To fix a problem in Soot or to contribute to Soot you can fork the Soot project on GitHub. This will generate a personal cloned repository for you to work on. To reincorporate your changes into Soot after they have been completed and tested, just send us a [pull request](https://help.github.com/articles/using-pull-requests). This will allow us to review your changes and merge them into the develop branch.
 
+### Style guidelines
+
 Pull requests will have to conform to our coding style guidelines which are _as close as possible_* to the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html). Our build server will reject pull requests that do not comply with our guidelines.
 
 Tutorials on how to apply automatic formatting and style enhancements can be found here:
 * [Eclipse](https://github.com/Sable/soot/wiki/Formatting-for-Eclipse)
 * [IntelliJ Idea](https://github.com/Sable/soot/wiki/Formatting-for-IntelliJ)
 
-Compliance with our guidelines is checked by the Maven Checkstyle plugin. One can run the checks by invoking `mvn validate`.
-By default, Maven will not fail but only report violations to our guidelines. However, our build server will reject the build if a pull request with existing violations is checked in. To mimic this behavior execute Maven with the `-Dcheckstyle.failOnViolation=true` argument.
-To disable the style checks completely (e.g., to improve build performance) use Maven's `-Dcheckstyle.skip` argument.
+Compliance with our guidelines is ensured by the Maven Checkstyle plugin. One can run the checks by invoking `mvn checkstyle:check`. Also, the check is bound to the Maven's `verify` phase. 
+Our build server will reject pull requests with existing violations. 
 
-**Make sure that `mvn test -Dcheckstyle.failOnViolation=true` terminates successfully before setting up a pull request or committing to the repository directly!**
+### License header
+
+Newly created files will have to have a [correct license header](https://github.com/Sable/soot/wiki/License-Header). Our build server will reject pull requests with missing license headers. The license check can be run locally by invoking `mvn license:check-file-header` or during the `verify` phase.
+
+**Make sure that `mvn clean verify` terminates successfully before setting up a pull request or committing to the repository directly!**
 
 
 
