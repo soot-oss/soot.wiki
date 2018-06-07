@@ -22,7 +22,7 @@ Our build server will reject pull requests with existing violations.
 
 ### License header
 
-Newly created files will have to have a [correct license header](https://github.com/Sable/soot/wiki/License-Header). Our build server will reject pull requests with missing license headers. The license check can be run locally by invoking `mvn license:check-file-header` or during the `verify` phase.
+Newly created classes will have to have a [correct license header](https://github.com/Sable/soot/wiki/License-Header) right after the _package declaration_ of the class. Our build server will reject pull requests with missing license headers. The license check can be run locally by invoking `mvn license:check-file-header` or during the `verify` phase.
 
 **Make sure that `mvn clean verify` terminates successfully before setting up a pull request or committing to the repository directly!**
 
