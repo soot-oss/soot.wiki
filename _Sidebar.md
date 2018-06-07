@@ -44,6 +44,7 @@
   * [Formatting for Eclipse](https://github.com/Sable/soot/wiki/Formatting-for-Eclipse)
   * [Formatting for IntelliJ](https://github.com/Sable/soot/wiki/Formatting-for-IntelliJ)
   * [Merging changes after introduction of formatting guidelines](https://github.com/Sable/soot/wiki/Merging-changes-after-introduction-of-formatting-guidelines)
+  * [License Header](https://github.com/Sable/soot/wiki/License-Header)
 * [Contributing to Soot](https://github.com/Sable/soot/wiki/Contributing-to-Soot)
 * [Updating the Soot Web Page](https://github.com/Sable/soot/wiki/Updating-the-Soot-web-page)
 * [Reporting Bugs](https://github.com/Sable/soot/wiki/Reporting-bugs)
