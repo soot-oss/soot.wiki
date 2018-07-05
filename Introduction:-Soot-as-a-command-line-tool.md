@@ -55,12 +55,13 @@ The principle way to have Soot process two classes A and B is just to add them t
     A.java  B.java
 
 Now, if you're working with JDK8, these Java files need to be compiled before they can be passed on as command-line parameters:
-    $ javac *.java
-    $ ls *.class
-    A.class B.class
-    $ java -cp sootclasses-trunk-jar-with-dependencies.jar soot.Main A B
-    Soot started on Tue Feb 20 05:52:52 CET 2018
-    soot.SootResolver$SootClassNotFoundException: couldn't find class: A (is your soot-class-path set properly?)
+
+`    $ javac *.java`
+    `$ ls *.class`
+    `A.class B.class`
+    `$ java -cp sootclasses-trunk-jar-with-dependencies.jar soot.Main A B`
+    `Soot started on Tue Feb 20 05:52:52 CET 2018`
+    `soot.SootResolver$SootClassNotFoundException: couldn't find class: A (is your soot-class-path set properly?)`
 
 Whooops, what went wrong there? Well, I omitted an important detail: **Soot has its own classpath!**
 
