@@ -1,5 +1,8 @@
 This page lists a number of extensions to Soot and/or tools that are designed to be used with Soot, and which can be helpful in different circumstances.
 
+##CogniCrypt
+[CogniCrypt](https://www.cognicrypt.org/) comprises a static analysis to identify misuses of cryptography APIs. The static analysis uses IDE/AL and Boomerang based on WPDS (see below). The implementation is [available as an official Eclipse open-source project](https://github.com/eclipse-cognicrypt/CogniCrypt).
+
 ## WPDS
 [Weighted Pushdown Systems (WDPS)](https://github.com/CROSSINGTUD/WPDS) are our preferred way of implementing efficient field, context and flow-sensitive static data-flow analyses, as described in our [POPL 2019 paper](http://www.bodden.de/pubs/sab19weighted.pdf). WDPS are more expressive than IFDS and IDE (see below). Further, our implementation of _Synchronized PDS_, as described in the paper, yields additional performance for field-sensitive analyses. The repository also comprises a very efficient, WPDS-based implementation of Boomerang (see below).
 
