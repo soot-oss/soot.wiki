@@ -1,6 +1,6 @@
 This page lists a number of extensions to Soot and/or tools that are designed to be used with Soot, and which can be helpful in different circumstances.
 
-##CogniCrypt
+## CogniCrypt
 [CogniCrypt](https://www.cognicrypt.org/) comprises a static analysis to identify misuses of cryptography APIs. The static analysis uses IDE/AL and Boomerang based on WPDS (see below). The implementation is [available as an official Eclipse open-source project](https://github.com/eclipse-cognicrypt/CogniCrypt).
 
 ## WPDS
