@@ -1,5 +1,8 @@
 This page lists a number of extensions to Soot and/or tools that are designed to be used with Soot, and which can be helpful in different circumstances.
 
+## WPDS
+[Weighted Pushdown Systems (WDPS)](https://github.com/CROSSINGTUD/WPDS) are our preferred way of implementing efficient field, context and flow-sensitive static data-flow analyses, as described in our [POPL 2019 paper](http://www.bodden.de/pubs/sab19weighted.pdf). WDPS are more expressive than IFDS and IDE (see below). Further, our implementation of _Synchronized PDS_, as described in the paper, yields additional performance for field-sensitive analyses. The repository also comprises a very efficient, WPDS-based implementation of Boomerang (see below).
+
 ## Heros
 
 [Heros](https://github.com/Sable/heros) supports the template-driven inter-procedural data-flow analysis of applications using the IFDS and IDE frameworks. Using Heros, you can quickly prototype context and flow-sensitive data-flow analyses by simply defining a set of flow functions.
@@ -35,7 +38,8 @@ The Just-in-Time analysis concepts aims at making static analysis more usable to
 [VisuFlow](https://github.com/VisuFlow) is a debugging environment designed to support static analysis writers understand and debug an analysis. It is written as an Eclipse plugin, and supports static data-flow analyses written on top of the Soot analysis framework.
 
 ## Boomerang
-[Boomerang](https://github.com/themaplelab/boomerang) is a demand-driven pointer analysis for Java built on top of Soot and Heros. Boomerang is context-,field, and flow-sensitive and efficiently answers pointer queries on demand. For a given variable at a statement, Boomerang computes (1) all potential objects a variable refers to a runtime (in form of their allocation statements) and (2) all *other* local variables pointing to the same objects.
+[Boomerang](https://github.com/secure-software-engineering/boomerang) is a demand-driven pointer analysis for Java built on top of Soot and Heros. Boomerang is context-,field, and flow-sensitive and efficiently answers pointer queries on demand. For a given variable at a statement, Boomerang computes (1) all potential objects a variable refers to a runtime (in form of their allocation statements) and (2) all *other* local variables pointing to the same objects.
+[This repository here](https://github.com/CROSSINGTUD/WPDS/tree/master/boomerangPDS) contains an updated and more efficient variant of Boomerang, based on WPDS, see above.
 
 ## IDE/AL
-[IDE/AL](https://github.com/themaplelab/ideal) builts on top of Boomerang and Heros and enables an alias-aware data-flow analysis, for instance, an alias-aware typestate analysis. IDE/AL automatically computes and constructs data-flow between aliases with a minimal overhead: Alias information is only compute where necessary.
+[IDE/AL](https://github.com/secure-software-engineering/ideal) builts on top of Boomerang and Heros and enables an alias-aware data-flow analysis, for instance, an alias-aware typestate analysis. IDE/AL automatically computes and constructs data-flow between aliases with a minimal overhead: Alias information is only compute where necessary.
