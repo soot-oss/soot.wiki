@@ -2,11 +2,11 @@
 
 First you have to get your soot installation running. An explanation can be found [here](https://github.com/Sable/soot/wiki/Introduction:-Soot-as-a-command-line-tool). 
 
-## The possibilties of soot
+## The possibilities of soot
 
 Soot has two fundamental uses; it can be used as a stand-alone command line tool or as a Java compiler framework. As a command line tool, Soot can:
 
-* dissassemble classfiles
+* disassemble classfiles
 * assemble classfiles
 * optimize classfiles
 
@@ -56,7 +56,7 @@ a streamlined representation of bytecode. Used to inspect Java bytecode as stack
 an SSA variation of jimple. Has two textual representations (.shimp files, and .shimple files.)
 
 * `grimp`
-aggregated (with respect to expression trees) jimple. The best intermediate representation for inspecting dissassembled code. Has two textual representations (.grimp files, and .grimple files.)
+aggregated (with respect to expression trees) jimple. The best intermediate representation for inspecting disassembled code. Has two textual representations (.grimp files, and .grimple files.)
 
 * `jasmin`
 a messy assembler format. Used mainly for debugging Soot. Jasmin files end with ".jasmin".
