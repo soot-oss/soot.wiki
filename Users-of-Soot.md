@@ -1,6 +1,7 @@
 ## Commercial Projects
 **Those can be both closed-source and open source.**
-### [Viadee Process Application Validator](https://www.viadee.de/java/process-application-validator)
+### Viadee Process Application Validator
+The [Viadee Process Application Validator](https://www.viadee.de/java/process-application-validator) is a BSD-licensed open-source tool that identifies potential problems in automated business processes, i.e. process applications that need to make assumptions about the underlying Java code, implementing the process. It is currently tailored for use with the [Camunda](https://camunda.com/) ecosystem and [available on Github](https://github.com/viadee/vPAV).
 
 ## Research Projects
 ### CogniCrypt
