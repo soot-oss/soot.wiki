@@ -28,7 +28,7 @@ Type parameters
 
 ### Constructor
 
-You have to implement a constructor that at least takes a [DirectedGraph<N>](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/graph/DirectedGraph.html) as an an argument (where N is your node type; see above) and passes this on to the super constructor. Also, you should call `doAnalysis()` at the end of your constructor, which will actually execute the flow analysis. Between the super constructor call and the call to `doAnalysis()` you can set up your own analysis data structures.
+You have to implement a constructor that at least takes a [DirectedGraph<N>](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/graph/DirectedGraph.html) as an argument (where N is your node type; see above) and passes this on to the super constructor. Also, you should call `doAnalysis()` at the end of your constructor, which will actually execute the flow analysis. Between the super constructor call and the call to `doAnalysis()` you can set up your own analysis data structures.
 
 ### `newInitialFlow()` and `entryInitialFlow()`
 
