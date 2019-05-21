@@ -50,7 +50,7 @@ At this place we can now insert the following:
     	  // insert "tmpRef = java.lang.System.out;" 
         units.insertBefore(Jimple.v().newAssignStmt( 
                   tmpRef, Jimple.v().newStaticFieldRef( 
-                  Scene.v().getField("").makeRef())), u);
+                  Scene.v().getField("<java.lang.System: java.io.PrintStream out>").makeRef())), u);
 
         // insert "tmpLong = 'HELLO';" 
         units.insertBefore(Jimple.v().newAssignStmt(tmpString, 
