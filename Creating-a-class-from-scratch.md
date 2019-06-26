@@ -104,16 +104,21 @@ We get the method with signature `<java.io.PrintStream: void println(java.lang.S
 
 ## Write to class file
 
-In order to write the program out to a `.class` file, the method bodies must be converted from Jimple to Jasmin, and assembled into bytecode. Assembly into bytecode is performed by a `JasminOutputStream`.
+The preferred way to write the program as a `.class` file is using ASM backend.
 
+    int java_version = Options.v().java_version();
+    String fileName = SourceLocator.v().getFileNameFor(sClass, Options.output_format_class);
+    OutputStream streamOut = new FileOutputStream(fileName);
+    BafASMBackend backend = new BafASMBackend(sClass, java_version);
+    backend.generateClassFile(streamOut);
+    streamOut.close();
+
+It is also possible to use the outdated Jasmin backend.
 We first construct the output stream that will take Jasmin source and output a `.class` file. We can either specify the filename manually, or we can let Soot determine the correct filename. We do the latter, here.
 
     String fileName = SourceLocator.v().getFileNameFor(sClass, Options.output_format_class);
     OutputStream streamOut = new JasminOutputStream(new FileOutputStream(fileName));
     PrintWriter writerOut = new PrintWriter(new OutputStreamWriter(streamOut));
-
-We now convert from Jimple to Jasmin, and print the resulting Jasmin class to the output stream.
-
     JasminClass jasminClass = new soot.jimple.JasminClass(sClass);
     jasminClass.print(writerOut);
     writerOut.flush();
