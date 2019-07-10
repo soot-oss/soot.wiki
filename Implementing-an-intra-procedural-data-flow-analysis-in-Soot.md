@@ -12,7 +12,7 @@ There exist three different kind of [FlowAnalysis](https://www.sable.mcgill.ca/s
 
 * [ForwardFlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardFlowAnalysis.html) – this analysis starts at the entry statement of a UnitGraph and propagates forward from there,
 * [BackwardsFlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/BackwardFlowAnalysis.html) – this analysis starts at the exit node(s) of a Unit Graph and propagates back from there (as an alternative you can produce the [InverseGraph](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/graph/InverseGraph.html) of your UnitGraph and use a ForwardFlowAnalysis; it does not matter); and
-* [ForwardBranchedFlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardBranchedFlowAnalysis.html) – this is essentially a forward analysis but it allows you to propagate different flow sets into different branches. For instance, if you process a statement like `if(p!=null)` then you may propagate the into “p is not null” into the “then” branch and “p is null” into the ”else” branch.
+* [ForwardBranchedFlowAnalysis](https://www.sable.mcgill.ca/soot/doc/soot/toolkits/scalar/ForwardBranchedFlowAnalysis.html) – this is essentially a forward analysis but it allows you to propagate different flow sets into different branches. For instance, if you process a statement like `if(p!=null)` then you may propagate “p is not null” into the “then” branch and “p is null” into the ”else” branch.
 
 What direction you want to use depends entirely on your analysis problem. In the following we assume that we want to do a forward analysis.
 
