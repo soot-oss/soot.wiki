@@ -68,7 +68,7 @@ Whooops, what went wrong there? Well, I omitted an important detail: **Soot has 
 
 ## Soot’s classpath
 
-Soot has it’s own classpath and will load files only from JAR files or directories on that path. By default, this path is empty and therefore in the above example Soot does not “see” the classes A and B although they exist. So let’s just add the current directory “.”:
+Soot has its own classpath and will load files only from JAR files or directories on that path. By default, this path is empty and therefore in the above example Soot does not “see” the classes A and B although they exist. So let’s just add the current directory “.”:
 
     $ java -cp sootclasses-trunk-jar-with-dependencies.jar soot.Main -cp . A B
     Soot started on Tue Feb 20 05:54:48 CET 2018
