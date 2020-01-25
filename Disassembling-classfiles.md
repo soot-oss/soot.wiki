@@ -140,4 +140,4 @@ should yield a file java.lang.String.baf containing text of the form:
 
 ## Output of `.jimple` or `.java` files
 
-Soot cannot only produce `.class` files, it can also produce `.jimple` and `.java` files and others. You can select the output format [using the `–f` option](https://github.com/Sable/soot/wiki/Tutorials). If you use `–f java` to decompile to Java please make sure that the file `<jre>/lib/jce.jar` is on Soot’s classpath.
+Soot cannot only produce `.class` files, it can also produce `.jimple` and `.java` files and others. You can select the output format [using the `–f` option](https://github.com/Sable/soot/wiki/Tutorials). If you use `–f dava` to decompile to Java please make sure that the file `<jre>/lib/jce.jar` is on Soot’s classpath.
