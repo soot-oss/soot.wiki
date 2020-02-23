@@ -10,7 +10,7 @@ The Soot - Eclipse Plugin integrates Soot, a Java optimization framework, with t
 * view attribute information at source and IR Levels
 * develop analyses with an interactive control flow graph
 
-This plugin works with the Eclipse official release 3.3 (tested on 3.3.2) and should run in any of the later releases.
+This plugin works with the Eclipse official release 3.3 (tested on 3.3.2) ~and should run in any of the later releases~.
 
 ## Installing the Plugin
 
