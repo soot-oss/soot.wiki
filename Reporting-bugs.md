@@ -8,7 +8,7 @@ Make sure that your problem also appears with the latest version of Soot, i.e., 
 
 ## Search the tracker
 
-Please first [search the issue tracker](https://github.com/Sable/soot/issues) to see if your problem has been reported already. If there is no existing bug report, feel free to create a new one. If there is an existing report, but you can give additional information (such as additional applications with which the problem also occurs), please add your data to this existing issue. If the existing issue report has already been closed, please only re-open it or comment on it if the same (or a closely related issue) re-appears, i.e., there is a high chance that the very same bug has re-appeared. Otherwise, create a new issue report.
+Please first [search the issue tracker](https://github.com/soot-oss/soot/issues) to see if your problem has been reported already. If there is no existing bug report, feel free to create a new one. If there is an existing report, but you can give additional information (such as additional applications with which the problem also occurs), please add your data to this existing issue. If the existing issue report has already been closed, please only re-open it or comment on it if the same (or a closely related issue) re-appears, i.e., there is a high chance that the very same bug has re-appeared. Otherwise, create a new issue report.
 
 Please do *not* use the issue tracker for asking questions on how to use Soot. These questions should rather be asked on the [mailing list](Getting-help).
 

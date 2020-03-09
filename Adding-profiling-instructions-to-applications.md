@@ -1,4 +1,4 @@
-To complete this tutorial, the developer should have a basic knowledge of Soot, including the SootClass, SootMethod and Unit classes. They are described in [this tutorial](https://github.com/Sable/soot/wiki/Fundamental-Soot-objects).
+To complete this tutorial, the developer should have a basic knowledge of Soot, including the SootClass, SootMethod and Unit classes. They are described in [this tutorial](https://github.com/soot-oss/soot/wiki/Fundamental-Soot-objects).
 
 ## Goals
 
@@ -42,7 +42,7 @@ Every `BodyTransformer` must declare some `internalTransform` method, carrying o
 
 ## Adding a Field
 
-We already know how to add `Local`s to a method body, this can be [read](https://github.com/Sable/soot/wiki/Creating-a-class-from-scratch) here. We now show how to add a field to a class.
+We already know how to add `Local`s to a method body, this can be [read](https://github.com/soot-oss/soot/wiki/Creating-a-class-from-scratch) here. We now show how to add a field to a class.
 
 Here, we want to add a counter field to the main class.
 
@@ -162,7 +162,7 @@ It is quite dandy to keep counters; they are useless unless outputted. We add pr
 
 Every `InvokeStmt` has an `InvokeExpr`. The `InvokeExpr` must be able to return the target method. Again, we can use signatures to test for the wanted method.
 
-We already saw how to make printing statements in [creating a class from scratch](https://github.com/Sable/soot/wiki/Creating-a-class-from-scratch) example. Here is the generated Jimple code.
+We already saw how to make printing statements in [creating a class from scratch](https://github.com/soot-oss/soot/wiki/Creating-a-class-from-scratch) example. Here is the generated Jimple code.
 
     tmpRef = <java.lang.System: java.io.PrintStream out>;
     tmpLong = <test: long gotoCount>;

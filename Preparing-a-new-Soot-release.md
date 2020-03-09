@@ -1,10 +1,10 @@
 ## Before the release date
 
-* Email recent Soot contributors and ask them to add their changes to subversion and update the [CHANGES](https://github.com/Sable/soot/blob/develop/CHANGES), [credits](https://github.com/Sable/soot/blob/develop/credits) and [Release_notice](https://github.com/Sable/soot/blob/develop/Release_notice) files
+* Email recent Soot contributors and ask them to add their changes to subversion and update the [CHANGES](https://github.com/soot-oss/soot/blob/develop/CHANGES), [credits](https://github.com/soot-oss/soot/blob/develop/credits) and [Release_notice](https://github.com/soot-oss/soot/blob/develop/Release_notice) files
 
  * Create a new milestone tag in soot's issue tracker to mark items that should be addressed before the release.
 
-* For all of [soot](https://github.com/Sable/soot/), [jasmin](https://github.com/Sable/jasmin/) and [heros](https://github.com/Sable/heros/) make sure that all dependencies are where they belong and are not duplicated. soot depends on heros and on jasmin, so for instance dependencies used by soot and heros should be packaged with heros only. Dependencies should always be in the respective `libs` directory.
+* For all of [soot](https://github.com/soot-oss/soot/), [jasmin](https://github.com/Sable/jasmin/) and [heros](https://github.com/Sable/heros/) make sure that all dependencies are where they belong and are not duplicated. soot depends on heros and on jasmin, so for instance dependencies used by soot and heros should be packaged with heros only. Dependencies should always be in the respective `libs` directory.
 
 * Ideally ensure Jasmin README and changes file are also up-to-date although they are currently hopelessly out of date
 
@@ -37,4 +37,4 @@ check in these files if they changed (in the "generated" directory)
 
 * When everything is working, [finish up the release branch](http://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/), merging it into `master`. This will also tag the released version.
 
-* Send an email to the soot-list with the [Release_notice](https://github.com/Sable/soot/blob/develop/Release_notice)
+* Send an email to the soot-list with the [Release_notice](https://github.com/soot-oss/soot/blob/develop/Release_notice)

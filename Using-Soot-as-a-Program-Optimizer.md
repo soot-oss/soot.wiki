@@ -1,7 +1,7 @@
 This tutorial describes the use of Soot as an optimization tool. After completing this tutorial, the user will be able to use Soot to optimize classfiles and whole applications.
 
 **Prerequisites**
-The user should have a working installation of Soot. How to setup Soot can be found in the first section of the [Running Soot](https://github.com/Sable/soot/wiki/Running-Soot) tutorial.
+The user should have a working installation of Soot. How to setup Soot can be found in the first section of the [Running Soot](https://github.com/soot-oss/soot/wiki/Running-Soot) tutorial.
 
 ## Classfile Optimization
 

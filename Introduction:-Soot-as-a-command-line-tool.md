@@ -37,7 +37,7 @@ Ok, so it seems to be working but what can we do with it now? Let’s have a loo
     -v -verbose                  Verbose mode
     ...
 
-The full list of command line options is always available [here](https://github.com/Sable/soot/wiki/Tutorials) and we encourage every Soot beginner to have a look at this documentation.
+The full list of command line options is always available [here](https://github.com/soot-oss/soot/wiki/Tutorials) and we encourage every Soot beginner to have a look at this documentation.
 
 ## Processing single files
 
@@ -186,4 +186,4 @@ So e.g. `-src-prec java` will load `A.java` in the above example.
 
 Classes that Soot actually processes are called **application classes**. This is opposed to **library classes**, which Soot does not process but only uses for type resolution. Application classes are usually those explicitly stated on the command line or those classes that reside in a directory referred to via `–process-dir`.
 
-When you use the `-app` option, however, then Soot also processes all classes referenced by these classes. It will _not_, however, process any classes in the JDK, i.e. classes in one of the `java.*` and `com.sun.*` packages. If you wish to include those too you have to use the special `–i` option, e.g. `-i java`. See [the guide on command line options](https://github.com/Sable/soot/wiki/Tutorials) for this and other command line options.
+When you use the `-app` option, however, then Soot also processes all classes referenced by these classes. It will _not_, however, process any classes in the JDK, i.e. classes in one of the `java.*` and `com.sun.*` packages. If you wish to include those too you have to use the special `–i` option, e.g. `-i java`. See [the guide on command line options](https://github.com/soot-oss/soot/wiki/Tutorials) for this and other command line options.

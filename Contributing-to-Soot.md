@@ -1,1 +1,1 @@
-Replaced by [file](https://github.com/Sable/soot/blob/develop/CONTRIBUTING.md)
+Replaced by [file](https://github.com/soot-oss/soot/blob/develop/CONTRIBUTING.md)

@@ -1,4 +1,4 @@
-An easy way to contribute new analyses to Soot is to use the plugin mechanism. This way analyses are interchangeable. All you have to do is to write an additional plugin class implementing [SootPhasePlugin](https://github.com/Sable/soot/blob/develop/src/soot/plugins/SootPhasePlugin.java). You have to implement four simple methods:
+An easy way to contribute new analyses to Soot is to use the plugin mechanism. This way analyses are interchangeable. All you have to do is to write an additional plugin class implementing [SootPhasePlugin](https://github.com/soot-oss/soot/blob/develop/src/soot/plugins/SootPhasePlugin.java). You have to implement four simple methods:
 
     public class MyFirstPlugin implements SootPhasePlugin {
         @Override
@@ -28,7 +28,7 @@ An easy way to contribute new analyses to Soot is to use the plugin mechanism. T
 If you want to use the plugin you have to create a configuration file and pass it to Soot. The configuration file is specified using xml:
 
     <?xml version="1.0" encoding="UTF-8"?>
-    <soot-plugins xmlns="http://github.com/Sable/soot/plugins">
+    <soot-plugins xmlns="http://github.com/soot-oss/soot/plugins">
       <!-- register MyFirstPlugin (the class implementing SootPhasePlugin) twice. --> 
       <phase-plugin phase="jap.foo" class="MyFirstPlugin"/>
       <phase-plugin phase="jap.bar" class="MyFirstPlugin"/>

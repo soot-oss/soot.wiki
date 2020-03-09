@@ -56,7 +56,7 @@ That’s it really. Again, a good example is [GuaranteedDefsAnalysis](https://sv
 
 ## 4. Debugging your flow analysis in Eclipse
 
-It is very easy to debug your flow analysis using the Soot Eclipse plugin. First [install the plugin](https://github.com/Sable/soot/wiki/Running-Soot-as-Eclipse-Plugin).
+It is very easy to debug your flow analysis using the Soot Eclipse plugin. First [install the plugin](https://github.com/soot-oss/soot/wiki/Running-Soot-as-Eclipse-Plugin).
 
 **NOTE:** The plugin is currently not working in Eclipse Luna
 

@@ -4,7 +4,7 @@ We describe here the notions of `Body`, `Unit`, `Local`, `Value`, `UnitBox` and 
 
 ## All about `Body`s
 
-In the tutorial [Creating a class from scratch](https://github.com/Sable/soot/wiki/Creating-a-class-from-scratch), the concept of a `Body` is introduced briefly. This section will describe `Body` in more detail.
+In the tutorial [Creating a class from scratch](https://github.com/soot-oss/soot/wiki/Creating-a-class-from-scratch), the concept of a `Body` is introduced briefly. This section will describe `Body` in more detail.
 
 Soot uses a `Body` to store code for a method. There are four kinds of Body in Soot - namely, `BafBody`, `JimpleBody`,`ShimpleBody` and `GrimpBody` - one for each intermediate representation.
 

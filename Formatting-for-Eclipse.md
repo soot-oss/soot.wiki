@@ -1,16 +1,16 @@
-To apply automatic formatting and style enforcement according to our guidelines with Eclipse, you will require three files from the [codingstyle](https://github.com/Sable/soot/tree/develop/codingstyle) directoy: [eclipse_code_cleanup.xml](https://github.com/Sable/soot/blob/develop/codingstyle/eclipse_code_cleanup.xml), [soot_eclipse_formatter.xml](https://github.com/Sable/soot/blob/develop/codingstyle/soot_eclipse_formatter.xml) and [soot_eclipse_importorder.importorder](https://github.com/Sable/soot/blob/develop/codingstyle/soot_eclipse_import.importorder).
+To apply automatic formatting and style enforcement according to our guidelines with Eclipse, you will require three files from the [codingstyle](https://github.com/soot-oss/soot/tree/develop/codingstyle) directoy: [eclipse_code_cleanup.xml](https://github.com/soot-oss/soot/blob/develop/codingstyle/eclipse_code_cleanup.xml), [soot_eclipse_formatter.xml](https://github.com/soot-oss/soot/blob/develop/codingstyle/soot_eclipse_formatter.xml) and [soot_eclipse_importorder.importorder](https://github.com/soot-oss/soot/blob/develop/codingstyle/soot_eclipse_import.importorder).
 
 ## Setup
 
 ### Step 1.
  Once you open the project in Eclipse, go to _Windows -> Preferences -> Java -> Code Style -> Clean Up_, click on 
-"Import" and select the [eclipse_code_cleanup.xml](https://github.com/Sable/soot/blob/develop/codingstyle/eclipse_code_cleanup.xml) file from the directory [codingstyle](https://github.com/Sable/soot/tree/develop/codingstyle).
+"Import" and select the [eclipse_code_cleanup.xml](https://github.com/soot-oss/soot/blob/develop/codingstyle/eclipse_code_cleanup.xml) file from the directory [codingstyle](https://github.com/soot-oss/soot/tree/develop/codingstyle).
 
 ### Step 2.
-Go to _Windows -> Preferences -> Java -> Code Style_ -> Formatter, click on "Import" and select the [soot_eclipse_formatter.xml](https://github.com/Sable/soot/blob/develop/codingstyle/soot_eclipse_formatter.xml) file from the directory [codingstyle](https://github.com/Sable/soot/tree/develop/codingstyle).
+Go to _Windows -> Preferences -> Java -> Code Style_ -> Formatter, click on "Import" and select the [soot_eclipse_formatter.xml](https://github.com/soot-oss/soot/blob/develop/codingstyle/soot_eclipse_formatter.xml) file from the directory [codingstyle](https://github.com/soot-oss/soot/tree/develop/codingstyle).
 
 ### Step 3.
-Go to _Windows -> Preferences -> Java -> Code Style -> Organize Imports_, click on "Import" and select the [soot_eclipse_import.importorder](https://github.com/Sable/soot/blob/develop/codingstyle/soot_eclipse_import.importorder) file from the directory [codingstyle](https://github.com/Sable/soot/tree/develop/codingstyle).
+Go to _Windows -> Preferences -> Java -> Code Style -> Organize Imports_, click on "Import" and select the [soot_eclipse_import.importorder](https://github.com/soot-oss/soot/blob/develop/codingstyle/soot_eclipse_import.importorder) file from the directory [codingstyle](https://github.com/soot-oss/soot/tree/develop/codingstyle).
 Change the values in the fields for "Number of imports needed for .* " and "Number of static imports needed for .* " to 999. And click "Apply and close".
 
 ## Apply

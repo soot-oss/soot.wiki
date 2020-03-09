@@ -1,6 +1,6 @@
 ## Setting up soot
 
-First you have to get your soot installation running. An explanation can be found [here](https://github.com/Sable/soot/wiki/Introduction:-Soot-as-a-command-line-tool). 
+First you have to get your soot installation running. An explanation can be found [here](https://github.com/soot-oss/soot/wiki/Introduction:-Soot-as-a-command-line-tool). 
 
 ## The possibilities of soot
 
@@ -82,7 +82,7 @@ Simply compile the class (using javac or other compilers), and try the following
 
 `java soot.Main -cp CLASSPATH -f jimple Hello`
 
-with your CLASSPATH set correctly according to [this](https://github.com/Sable/soot/wiki/Introduction:-Soot-as-a-command-line-tool#soots-classpath) tutorial.
+with your CLASSPATH set correctly according to [this](https://github.com/soot-oss/soot/wiki/Introduction:-Soot-as-a-command-line-tool#soots-classpath) tutorial.
 
 Once your `CLASSPATH` is set up properly, you should get:
 
@@ -140,4 +140,4 @@ should yield a file java.lang.String.baf containing text of the form:
 
 ## Output of `.jimple` or `.java` files
 
-Soot cannot only produce `.class` files, it can also produce `.jimple` and `.java` files and others. You can select the output format [using the `–f` option](https://github.com/Sable/soot/wiki/Tutorials). If you use `–f dava` to decompile to Java please make sure that the file `<jre>/lib/jce.jar` is on Soot’s classpath.
+Soot cannot only produce `.class` files, it can also produce `.jimple` and `.java` files and others. You can select the output format [using the `–f` option](https://github.com/soot-oss/soot/wiki/Tutorials). If you use `–f dava` to decompile to Java please make sure that the file `<jre>/lib/jce.jar` is on Soot’s classpath.

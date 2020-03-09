@@ -1,4 +1,4 @@
- This tutorial will show you how to add various kinds of class file attributes to a program, created from scratch, with Soot. It extends the program introduced in [Creating a class file from scratch](https://github.com/Sable/soot/wiki/Creating-a-class-from-scratch). Another, slightly more detailed, illustration of this process is available in the Soot tutorial [Adding attributes to class files](https://github.com/Sable/soot/wiki/Adding-attributes-to-class-files-%28Advanced%29).
+ This tutorial will show you how to add various kinds of class file attributes to a program, created from scratch, with Soot. It extends the program introduced in [Creating a class file from scratch](https://github.com/soot-oss/soot/wiki/Creating-a-class-from-scratch). Another, slightly more detailed, illustration of this process is available in the Soot tutorial [Adding attributes to class files](https://github.com/soot-oss/soot/wiki/Adding-attributes-to-class-files-%28Advanced%29).
 
 ## Class file Attributes
 Attributes are name-value pairs that can be associated with various class file structures. The Java VM spec (chapter 4.7) defines four different kinds of attribute. (Or, to be more precise, attributes can be attached to four different class file structures.) The four are: class, field, method, and code.
@@ -11,7 +11,7 @@ All attributes have the following structure:
         u1 info[attribute_length];
     }
 
-We will extend the [program](code/createclass/Main.java) from the [Creating a class file from scratch](https://github.com/Sable/soot/wiki/Creating-a-class-from-scratch) tutorial to add attributes of each kind to the class file it produces.
+We will extend the [program](code/createclass/Main.java) from the [Creating a class file from scratch](https://github.com/soot-oss/soot/wiki/Creating-a-class-from-scratch) tutorial to add attributes of each kind to the class file it produces.
 
 ## Soot Hosts and Tags
 

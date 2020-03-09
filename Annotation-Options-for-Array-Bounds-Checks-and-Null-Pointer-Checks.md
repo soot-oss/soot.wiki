@@ -4,7 +4,7 @@ Java requires array bounds checks when accessing arrays, and null pointer checks
 
 Soot provides static analyses for detecting safe array and object accesses in a method. These analyses mark array and object reference bytecodes as either safe or unsafe. The results of these analyses are encoded into the class file as attributes, which can then be understood by an interpreter or JIT compiler. If a bytecode is marked as safe in its attribute, the associated comparison instructions can be eliminated. This can speed up the execution of Java applications. Our process of encoding class files with attributes is called _annotation_.
 
-Soot can be used as a compiler framework to support any attributes you would like to define; they can then be encoded into the class file. The process of adding new analyses and attributes is documented in [Adding attributes to class files via Soot](https://github.com/Sable/soot/wiki/Adding-attributes-to-class-files-%28Basic%29). 
+Soot can be used as a compiler framework to support any attributes you would like to define; they can then be encoded into the class file. The process of adding new analyses and attributes is documented in [Adding attributes to class files via Soot](https://github.com/soot-oss/soot/wiki/Adding-attributes-to-class-files-%28Basic%29). 
 
 ## Annotation options in Soot
 

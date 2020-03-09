@@ -2,7 +2,7 @@ Found a mistake in [Soot's webpage](https://sable.github.io/soot/) or want to ad
 
 ### For registered committers
 
-Simply open the [branch gh-pages](https://github.com/Sable/soot/tree/gh-pages) and edit the appropriate .md file. Upon saving your change, Github will update the webpage from the Markdown file automatically.
+Simply open the [branch gh-pages](https://github.com/soot-oss/soot/tree/gh-pages) and edit the appropriate .md file. Upon saving your change, Github will update the webpage from the Markdown file automatically.
 
 ### For any registered Github user
 

@@ -4,7 +4,7 @@ Download Eclipse Download Eclipse IDE from following link:
 
 **Step2:**  
 Use the link mentioned below to download a simple .psf file or use the URL in eclipse to import team project set. This integrates heros, jasmin and soot into eclipse instead of downloading each of them manually. For detailed steps please see screen shots below:  
-[https://raw.github.com/Sable/soot/develop/soot.psf](https://raw.github.com/Sable/soot/develop/soot.psf)
+[https://raw.github.com/soot-oss/soot/develop/soot.psf](https://raw.github.com/soot-oss/soot/develop/soot.psf)
 
 
 Go to File -> import -> team project set -> Next -> Enter the above URL -> Click Finish
