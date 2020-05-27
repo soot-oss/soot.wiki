@@ -52,7 +52,7 @@ The Just-in-Time analysis concepts aims at making static analysis more usable to
 [VisuFlow](https://github.com/VisuFlow) is a debugging environment designed to support static analysis writers understand and debug an analysis. It is written as an Eclipse plugin, and supports static data-flow analyses written on top of the Soot analysis framework.
 
 ### CryptoGuard
-[CryptoGuard](https://github.com/franceme/cryptoguard) is a static tool to detect cryptographic and SSL/TLS API misuses in Java and Android. The static data-flow analyses of CryptoGuard is written on top of the Soot. To know more about CryptoGuard, please look into our [CCS'19 paper](https://www.sazzadur.com/pdfs/cryptoguard_ccs_19.pdf).
+[CryptoGuard](https://github.com/CryptoGuardOSS/cryptoguard) is a static tool to detect cryptographic and SSL/TLS API misuses in Java and Android. The static data-flow analyses of CryptoGuard is written on top of the Soot. To know more about CryptoGuard, please look into our [CCS'19 paper](https://www.sazzadur.com/pdfs/cryptoguard_ccs_19.pdf).
 
 ### Your project here...
 
