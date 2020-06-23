@@ -1,20 +1,27 @@
 ## Commercial Projects
+
 **Those can be both closed-source and open source.**
+
 ### Viadee Process Application Validator
+
 The [Viadee Process Application Validator](https://www.viadee.de/java/process-application-validator) is a BSD-licensed open-source tool that identifies potential problems in automated business processes, i.e. process applications that need to make assumptions about the underlying Java code, implementing the process. It is currently tailored for use with the [Camunda](https://camunda.com/) ecosystem and [available on Github](https://github.com/viadee/vPAV).
 
 ## Research Projects
+
 ### CogniCrypt
+
 [CogniCrypt](https://www.cognicrypt.org/) comprises a static analysis to identify misuses of cryptography APIs. The static analysis uses IDE/AL and Boomerang based on WPDS (see below). The implementation is [available as an official Eclipse open-source project](https://github.com/eclipse-cognicrypt/CogniCrypt).
 
 ### WPDS
 [Weighted Pushdown Systems (WDPS)](https://github.com/CROSSINGTUD/WPDS) are our preferred way of implementing efficient field, context and flow-sensitive static data-flow analyses, as described in our [POPL 2019 paper](http://www.bodden.de/pubs/sab19context.pdf). WDPS are more expressive than IFDS and IDE (see below). Further, our implementation of _Synchronized PDS_, as described in the paper, yields additional performance for field-sensitive analyses. The repository also comprises a very efficient, WPDS-based implementation of Boomerang and IDE/AL (see below).
 
 ### Boomerang
+
 [Boomerang](https://github.com/secure-software-engineering/boomerang) is a demand-driven pointer analysis for Java built on top of Soot and Heros. Boomerang is context-,field, and flow-sensitive and efficiently answers pointer queries on demand. For a given variable at a statement, Boomerang computes (1) all potential objects a variable refers to a runtime (in form of their allocation statements) and (2) all *other* local variables pointing to the same objects.
 [This repository here](https://github.com/CROSSINGTUD/WPDS/tree/master/boomerangPDS) contains an updated and more efficient variant of Boomerang, based on WPDS, see above.
 
 ### IDE/AL
+
 [IDE/AL](https://github.com/secure-software-engineering/ideal) builts on top of Boomerang and Heros and enables an alias-aware data-flow analysis, for instance, an alias-aware typestate analysis. IDE/AL automatically computes and constructs data-flow between aliases with a minimal overhead: Alias information is only compute where necessary. [This repository here](https://github.com/CROSSINGTUD/WPDS/tree/master/idealPDS) contains an updated and more efficient variant of IDE/AL, based on WPDS, see above.
 
 ### Heros
@@ -46,12 +53,15 @@ The [JavaEE Entry Point Generator](https://github.com/uni-bremen-agst/javaee-ent
 [JTDec](http://pub.ist.ac.at/~akafshda/JTDec/) adds a tree-decomposition framework to Soot. It can be used to obtain small-width tree decompositions of Soot Methods and balance them so that they can be utilized for other analyses. 
 
 ### Cheetah
+
 The Just-in-Time analysis concepts aims at making static analysis more usable to the end user, often the code developer. It allows analysis writers to encode prioritization properties into the analysis. At runtime, certain paths are analyzed before others, allowing important results to be returned first. [Cheetah](https://github.com/secure-software-engineering/cheetah) is an implementation of the Just-in-Time analysis concept for taint analysis for Android applications. It is integrated in the Eclipse IDE as a plugin.
 
 ### VisuFlow
+
 [VisuFlow](https://github.com/VisuFlow) is a debugging environment designed to support static analysis writers understand and debug an analysis. It is written as an Eclipse plugin, and supports static data-flow analyses written on top of the Soot analysis framework.
 
 ### CryptoGuard
+
 [CryptoGuard](https://github.com/CryptoGuardOSS/cryptoguard) is a static tool to detect cryptographic and SSL/TLS API misuses in Java and Android. The static data-flow analyses of CryptoGuard is written on top of the Soot. To know more about CryptoGuard, please look into our [CCS'19 paper](https://www.sazzadur.com/pdfs/cryptoguard_ccs_19.pdf).
 
 ### Your project here...
