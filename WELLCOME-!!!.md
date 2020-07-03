@@ -1,1 +1,0 @@
-![](https://www.google.com/url?sa=i&url=http%3A%2F%2Fanime.reactor.cc%2Fsearch%2Fanime%2Bass&psig=AOvVaw1v1MOdf3IfH1tYlMruZW61&ust=1593840891626000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIi_lpWusOoCFQAAAAAdAAAAABAD)
