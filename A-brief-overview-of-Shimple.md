@@ -1,5 +1,7 @@
 This document briefly describes Shimple, an SSA variant of Soot's Jimple internal representation. It assumes general knowledge of Soot, Jimple and SSA form. You may wish to jump directly to the walk-through section for a demonstration of why you might be interested in using Shimple either by implementing analyses or by applying existing optimizations. 
 
+> **Note:** While Soot supports SSA through Shimple, please note that most other analyses are implemented on top of Jimple. Hence, if you implement an analysis on top of SSA/Shimple, you may need to handle this gap somehow, mapping results from the one representation to the other.
+
 ## Why Shimple?
 
 Static Single Assignment (SSA) form guarantees a single static definition point for every variable used in a program, thereby significantly simplifying as well as enabling certain analyses.
