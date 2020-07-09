@@ -83,7 +83,6 @@ Since a little more than a year, Soot has an additional pack, `db`, not shown on
 One other big point confusion is always which packs are enabled when. The following document explains all the settings in question and their defaults.
 
 * [Soot command line](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/3.0.0/options/soot_options.htm) (watch out for the `–w` and `–O` options)
-`–O` will enable the optimization packs bop, gop, jop and sop (i.e. sets e.g. `–p jop enabled:true`), `–w` enables `wjop` and `wsop`
-`–w` will enable the whole-program packs, i.e., `wjpp', `cg', `wjop' and `wjap'
+`–O` will enable the optimization packs bop, gop, jop and sop (i.e. sets e.g. `–p jop enabled:true`), `–w` will enable the whole-program packs, i.e., `wjpp', `cg', and `wjap', `–W` enables `wjop` and `wsop`
 
 This document now also describes every single phase in every pack and its settings.
