@@ -24,7 +24,7 @@ The following guide exists but is quite outdated. We welcome updates to it.
 
 ## Using Soot as a framework for inter-procedural program analysis
 Soot allows you to implement inter-procedural program analyses in a template-driven style using a number of modular add-on frameworks:
-* Use [Inter-procedural program analysis with Soot and Heros](./Soot-and-Heros) to implement a _distributive_ program analysis based on [IFDS/IDE](https://link.springer.com/chapter/10.1007/3-540-59293-8_226).
+* Use [Inter-procedural program analysis with Soot and Heros](./Inter-procedural-program-analysis-with-Soot-and-Heros) to implement a _distributive_ program analysis based on [IFDS/IDE](https://link.springer.com/chapter/10.1007/3-540-59293-8_226).
 
 ## Using Soot as a command-line tool
 * [Annotation Options for Array Bounds and Null Pointer Checks](https://github.com/Sable/soot/wiki/Annotation-Options-for-Array-Bounds-Checks-and-Null-Pointer-Checks)
