@@ -17,7 +17,6 @@
   * [Introduction](https://github.com/Sable/soot/wiki/Introduction:-Soot-as-a-command-line-tool)
   * [Running Soot](https://github.com/Sable/soot/wiki/Running-Soot)
   * [Disassembling classfiles](https://github.com/Sable/soot/wiki/Disassembling-classfiles)
-  * [Running Soot as Eclipse Plugin](https://github.com/Sable/soot/wiki/Running-Soot-as-Eclipse-Plugin)
 * **A Few Uses of Soot**
   * [Using Soot as a Program Optimizer](https://github.com/Sable/soot/wiki/Using-Soot-as-a-Program-Optimizer)
   * [Using Soot and TamiFlex to analyze DaCapo](https://github.com/Sable/soot/wiki/Using-Soot-and-TamiFlex-to-analyze-DaCapo)
