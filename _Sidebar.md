@@ -49,6 +49,3 @@
 * [Updating the Soot Web Page](https://github.com/Sable/soot/wiki/Updating-the-Soot-web-page)
 * [Reporting Bugs](https://github.com/Sable/soot/wiki/Reporting-bugs)
 * [Preparing a New Soot Release](https://github.com/Sable/soot/wiki/Preparing-a-new-Soot-release)
-
-Also check out [Soot's webpage](https://soot-oss.github.io/soot/)
-**NOTE:** If you find any bugs in those tutorials (or other parts of Soot) please help us out by reporting them in our [issue tracker](https://github.com/Sable/soot/issues).
