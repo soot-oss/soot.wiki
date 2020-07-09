@@ -2,8 +2,10 @@
 
 ## Reference Material
 * [Command line options, Phase options and JavaDoc](https://github.com/Sable/soot/wiki/Options-and-JavaDoc)
-* [A Survivor's Guide to Java Program Analysis with Soot](http://www.brics.dk/SootGuide/) (by Arni Einarsson and Janus Dam Nielsen)
 * [PLDI Tutorial](https://github.com/Sable/soot/raw/develop/doc/PLDI03_Tutorial.pdf)
+
+The following guide exists but is quite outdated. We welcome updates to it.
+* [A Survivor's Guide to Java Program Analysis with Soot](http://www.brics.dk/SootGuide/) (by Arni Einarsson and Janus Dam Nielsen)
 
 ## General notions
 * [Fundamental Soot Objects](https://github.com/Sable/soot/wiki/Fundamental-Soot-objects)
