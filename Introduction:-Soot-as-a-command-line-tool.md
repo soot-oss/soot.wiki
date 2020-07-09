@@ -36,7 +36,7 @@ Ok, so it seems to be working but what can we do with it now? Let’s have a loo
     -v -verbose                  Verbose mode
     ...
 
-The full list of command line options is always available [here](https://github.com/Sable/soot/wiki/Tutorials) and we encourage every Soot beginner to have a look at this documentation.
+The full list of command line options is always available [here](./Options-and-JavaDoc) and we encourage every Soot beginner to have a look at this documentation.
 
 ## Processing single files
 
