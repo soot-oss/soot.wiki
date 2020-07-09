@@ -1,0 +1,1 @@
+Using the [Heros](https://github.com/Sable/heros) framework, you can easily implement very efficient and precise inter-procedural program analyses in the IFDS/IDE frameworks.
