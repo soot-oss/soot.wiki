@@ -22,12 +22,13 @@ The following guide exists but is quite outdated. We welcome updates to it.
 * [Implementing an intra-procedural data-flow analysis in Soot](https://github.com/Sable/soot/wiki/Implementing-an-intra-procedural-data-flow-analysis-in-Soot)
 * [Instrumenting Android Apps with Soot](https://github.com/Sable/soot/wiki/Instrumenting-Android-Apps-with-Soot)
 
+## Using Soot as a framework for inter-procedural program analysis
+Soot allows you to implement inter-procedural program analyses in a template-driven style using a number of modular add-on frameworks:
+* Use [Inter-procedural program analysis with Soot and Heros](./Soot-and-Heros) to implement a _distributive_ program analysis based on [IFDS/IDE](https://link.springer.com/chapter/10.1007/3-540-59293-8_226).
+
 ## Using Soot as a command-line tool
 * [Annotation Options for Array Bounds and Null Pointer Checks](https://github.com/Sable/soot/wiki/Annotation-Options-for-Array-Bounds-Checks-and-Null-Pointer-Checks)
 * [Using Side-Effect Attributes](https://github.com/Sable/soot/wiki/Using-Side-Effect-Attributes)
-
-## Using the Soot Eclipse Plugin
-* [Plugin Installation](https://github.com/Sable/soot/wiki/Eclipse-Plugin-Installation)
 
 ## Using Soot as a compiler framework
 * [Creating a Class File from Scratch](https://github.com/Sable/soot/wiki/Creating-a-class-from-scratch)
