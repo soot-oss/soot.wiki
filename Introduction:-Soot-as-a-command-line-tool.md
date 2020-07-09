@@ -16,7 +16,7 @@ After having downloaded the file we can give soot a try:
 
 ## Bleeding-edge version (nightly build)
 
-For the really brave among you, the [Software Engineering Group](https://www.hni.uni-paderborn.de/en/software-engineering) at [Universität Paderborn](https://www.uni-paderborn.de) provides a nightly build that is directly drawn from our Github repository. Usually, the latest nightly build is the most stable version of Soot because tend to test code before we commit it. However, this may not always be true. [The Soot webpage](https://sable.github.io/soot/) tells you where to download the nightly builds.
+For the really brave among you, the [Software Engineering Group](https://www.hni.uni-paderborn.de/en/software-engineering) at [Paderborn University](https://www.uni-paderborn.de) provides a nightly build that is directly drawn from our Github repository. Usually, the latest nightly build is the most stable version of Soot because tend to test code before we commit it. However, this may not always be true. [The Soot webpage](https://sable.github.io/soot/) tells you where to download the nightly builds.
 
 ## Soot’s command line
 
