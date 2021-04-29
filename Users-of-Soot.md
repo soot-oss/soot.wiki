@@ -64,5 +64,9 @@ The Just-in-Time analysis concepts aims at making static analysis more usable to
 
 [CryptoGuard](https://github.com/CryptoGuardOSS/cryptoguard) is a static tool to detect cryptographic and SSL/TLS API misuses in Java and Android. The static data-flow analyses of CryptoGuard is written on top of the Soot. To know more about CryptoGuard, please look into our [CCS'19 paper](https://www.sazzadur.com/pdfs/cryptoguard_ccs_19.pdf).
 
+### Mandoline
+
+[Mandoline](https://github.com/resess/Mandoline) is an accurate, low-overhead dynamic slicer for Android. Mandoline automatically generates a backward dynamic slice from a user-selected executed statement and variables used in the statement. Mandoline is the first dynamic slicer for Android apps that accounts for data flows through fields and framework methods. Mandoline uses soot for instrumentation and static analysis. More information about Mandoline is in our [ICST'21 paper](https://www.ece.ubc.ca/~mjulia/publications/Mandoline_2021.pdf)
+
 ### Your project here...
 
