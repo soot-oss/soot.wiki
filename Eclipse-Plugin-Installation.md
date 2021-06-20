@@ -20,11 +20,11 @@ There are several ways to install the Soot plugin for Eclipse.
 
 The easiest way to install the Soot-Eclipse plugin is to download the Eclipse Plugin Quickstart zip from the Soot download page, and expand it inside the root directory of your Eclipse installation. This package contains compiled versions of everything you need to run Soot in Eclipse: the plugin itself, Soot, Jasmin and Polyglot; these are all placed in subdirectories of your Eclipse "plugins" and "features" directories.
 
-[Download](http://sable.github.io/soot/eclipse/Soot.zip)
+[Download](http://soot-oss.github.io/soot/eclipse/Soot.zip)
 
 ### Eclipse Update Site
 
-There is also an [Eclipse Update Site](http://sable.github.io/soot/eclipse/) that you can add to your Eclipse installation and use to obtain the plugin.
+There is also an [Eclipse Update Site](http://soot-oss.github.io/soot/eclipse/) that you can add to your Eclipse installation and use to obtain the plugin.
 
 ### Custom Installation
 
