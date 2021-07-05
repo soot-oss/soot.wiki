@@ -1,5 +1,5 @@
 # Table of Contents
-* [[Home]]
+* [[Home]] d
 * [Getting Help](https://github.com/Sable/soot/wiki/Getting-help)
 * [[Tutorials]]
 * **Reference Material**
