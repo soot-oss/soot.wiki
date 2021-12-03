@@ -94,6 +94,8 @@ In the first option you add your JDK’s `rt.jar` to Soot’s classpath (not the
     Soot finished on Tue Feb 20 06:12:01 CET 2018
     Soot has run for 0 min. 1 sec.
 
+Note: On Windows, you should use `;` as path splitter, not `:`.
+
 Heureka! This seems to have worked. Soot successfully processed the two `.java` files and placed resulting `.class` files into the sootOutput folder. Note that in general, Soot will process all classes you name on the command line and all classes referenced by those classes.
 
 Beware, though, a common mistake is the following:
