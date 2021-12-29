@@ -2,12 +2,8 @@
 
 You can obtain the Soot command-line options and JavaDoc for either one of our managed releases or for the latest snapshot build of the `develop` branch.
 
-Note: When integrating Soot with Maven, Maven is also able to obtain the correct JavaDoc for the used version.
+_Note_: When integrating Soot with Maven, Maven is also able to obtain the correct JavaDoc for the used version.
 
-## Release
+Options and JavaDoc for all releases and development versions can be found [here](https://soot-oss.github.io/soot/docs).
 
-Options and Java Doc can be found [here](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/) in the `options` and `jdoc` folders corresponding to the Soot release version.
 
-## Development
-- [Options](https://soot-build.cs.uni-paderborn.de/public/origin/develop/soot/soot-develop/options/soot_options.htm)
-- [Java Doc](https://soot-build.cs.uni-paderborn.de/public/origin/develop/soot/soot-develop/jdoc/)
