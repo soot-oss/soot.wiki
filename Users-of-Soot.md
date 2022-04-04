@@ -68,5 +68,9 @@ The Just-in-Time analysis concepts aims at making static analysis more usable to
 
 [Mandoline](https://github.com/resess/Mandoline) is an accurate, low-overhead dynamic slicer for Android. Mandoline automatically generates a backward dynamic slice from a user-selected executed statement and variables used in the statement. Mandoline is the first dynamic slicer for Android apps that accounts for data flows through fields and framework methods. Mandoline uses soot for instrumentation and static analysis. More information about Mandoline is in our [ICST'21 paper](https://www.ece.ubc.ca/~mjulia/publications/Mandoline_2021.pdf)
 
+### Joern
+
+[Joern](https://joern.io) is a platform for analyzing source code, bytecode, and binary executables. It generates code property graphs (CPGs), a graph representation of code for cross-language code analysis. Code property graphs are stored in a custom graph database. This allows code to be mined using search queries formulated in a Scala-based domain-specific query language. Joern is developed with the goal of providing a useful tool for vulnerability discovery and research in static program analysis. Joern uses Soot for JVM bytecode support.
+
 ### Your project here...
 
