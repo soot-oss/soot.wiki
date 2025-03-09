@@ -1,6 +1,6 @@
 ## Obtaining Soot
 
-You can always download the latest release version of Soot from [here](https://soot-build.cs.uni-paderborn.de/public/origin/master/soot/soot-master/). From the "Build" folder you can choose a bunch of different options but usually you will just be needing the following:
+You can always download the latest release version of Soot from [here](https://repo1.maven.org/maven2/org/soot-oss/soot/). From the "Build" folder you can choose a bunch of different options but usually you will just be needing the following:
 
 * sootclasses-trunk-jar-with-dependencies.jar
 
